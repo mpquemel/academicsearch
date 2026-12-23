@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Search Explorer — Gebruikershandleiding</title>
+    <style>
+:root { --primary: #0056b3; --text: #222; --bg: #fafafa; --code-bg: #f0f0f0; }
+* { box-sizing: border-box; }
+body { font-family: sans-serif; line-height: 1.8; max-width: 860px; margin: 0 auto; padding: 20px; background: var(--bg); color: var(--text); }
+h1 { color: var(--primary); border-bottom: 3px solid var(--primary); padding-bottom: 8px; }
+h2 { color: var(--primary); margin-top: 34px; }
+h3 { color: #333; }
+a { color: var(--primary); }
+a:focus, a:hover { text-decoration: none; outline: 2px solid var(--primary); }
+code, kbd { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+kbd { border: 1px solid #ccc; box-shadow: 0 1px 0 #ccc; }
+pre { background: var(--code-bg); padding: 12px; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; }
+ul, ol { margin: 10px 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.note { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.warning { background: #f8d7da; border-left: 4px solid #dc3545; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.tip { background: #d1e7dd; border-left: 4px solid #198754; padding: 12px; margin: 15px 0; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) { background: #f4f4f4; }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary); color: #fff; padding: 8px; text-decoration: none; }
+.skip-link:focus { top: 0; }
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 4px 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Naar de hoofdinhoud</a>
+
+    <header role="banner">
+        <h1>Academic Search Explorer — Gebruikershandleiding</h1>
+    </header>
+
+    <nav role="navigation" aria-label="Inhoudsopgave">
+        <h2>Inhoudsopgave</h2>
+        <ul>
+            <li><a href="#1-beschrijving">1. Beschrijving</a></li>
+            <li><a href="#2-vereisten">2. Vereisten</a></li>
+            <li><a href="#3-installatie">3. Installatie</a></li>
+            <li><a href="#4-opdrachten-en-sneltoetsen">4. Opdrachten en sneltoetsen</a></li>
+            <li><a href="#5-stapsgewijs-gebruik">5. Stapsgewijs gebruik</a></li>
+            <li><a href="#6-categorieën-en-diensten-55-diensten">6. Categorieën en diensten (55 diensten)</a></li>
+            <li><a href="#7-configuratie">7. Configuratie</a></li>
+            <li><a href="#8-privacy">8. Privacy</a></li>
+            <li><a href="#9-probleemoplossing">9. Probleemoplossing</a></li>
+            <li><a href="#10-versiegeschiedenis">10. Versiegeschiedenis</a></li>
+            <li><a href="#11-licentie">11. Licentie</a></li>
+            <li><a href="#12-erkenningen">12. Erkenningen</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" role="main">
+
+<p><strong>Versie 1.0.0</strong> · Auteur: <strong>Melhym Quemel</strong> — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a> · <a href="https://github.com/mpquemel/academicsearch">Projectpagina</a></p>
+<h2 id="1-beschrijving">1. Beschrijving</h2>
+<p><strong>Academic Search Explorer</strong> (<code>academicsearch</code>) is een NVDA-add-on die academisch, juridisch en wetenschappelijk onderzoek versnelt door een zoekterm rechtstreeks naar geparametriseerde webdiensten in uw standaardbrowser te sturen.</p>
+<p>De add-on biedt een zoekdialoogvenster met <strong>6 categorieën</strong> en <strong>55 diensten</strong> — AI-assistenten, wetenschappelijke databases, juridische bronnen, statistieken en gezondheidsgegevens, geavanceerd zoeken (dorks) en productiviteitshulpmiddelen — en opent de juiste zoekpagina met de term al gecodeerd, zodat u deze nooit opnieuw hoeft in te typen.</p>
+<p>Met één enkele sneltoets kunt u:</p>
+<ul>
+<li>Het zoekdialoogvenster openen en een categorie kiezen (bijvoorbeeld <em>Recht en wetgeving</em>).</li>
+<li>Een dienst kiezen (bijvoorbeeld <em>STF Jurisprudentie</em> of <em>Google Scholar</em>) en op <strong>Enter</strong> drukken — de browser opent de resultatenpagina met uw zoekterm.</li>
+<li>Voor diensten die geen zoekterm in de URL accepteren (bijvoorbeeld <em>ChatGPT</em> of <em>ZeroGPT</em>), de startpagina van de dienst openen zonder dat het zoektermveld verplicht is.</li>
+</ul>
+<h2 id="2-vereisten">2. Vereisten</h2>
+<ul>
+<li><strong>NVDA 2026.1 of hoger</strong> (Python 3.13, 64-bit).</li>
+<li><strong>Windows 10 of hoger</strong>.</li>
+<li>Een <strong>standaardwebbrowser</strong> ingesteld in Windows (de pagina van de dienst wordt daarin geopend).</li>
+<li><strong>Internetverbinding</strong> om de pagina in de browser te laden (de add-on zelf doet geen netwerkaanvragen).</li>
+</ul>
+<h2 id="3-installatie">3. Installatie</h2>
+<ol>
+<li>Download het pakket <code>academicSearch-1.0.0.nvda-addon</code>.</li>
+<li>Open het bestand rechtstreeks, of ga naar <strong>NVDA-menu → Extra → Add-on Store → Installeren vanuit externe bron</strong> en selecteer het gedownloade bestand.</li>
+<li>Bevestig de installatievraag en start NVDA opnieuw wanneer daarom wordt gevraagd.</li>
+<li>Druk op <strong>NVDA+Shift+P</strong> om het zoekdialoogvenster te openen.</li>
+</ol>
+<p>Om de add-on later te verwijderen: <strong>NVDA-menu → Extra → Add-on Store → Geïnstalleerde add-ons → Academic Search Explorer → Verwijderen</strong>.</p>
+<h2 id="4-opdrachten-en-sneltoetsen">4. Opdrachten en sneltoetsen</h2>
+<table>
+<thead>
+<tr>
+<th>Sneltoets</th>
+<th>Categorie</th>
+<th>Actie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVDA+Shift+P</strong></td>
+<td>Academisch zoeken</td>
+<td>Opent het dialoogvenster <strong>Academic Search Explorer</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>Binnen het dialoogvenster:</p>
+<table>
+<thead>
+<tr>
+<th>Sneltoets</th>
+<th>Besturingselement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Alt+T</strong></td>
+<td>Zoektermveld</td>
+</tr>
+<tr>
+<td><strong>Alt+C</strong></td>
+<td>Keuzelijst voor categorieën</td>
+</tr>
+<tr>
+<td><strong>Alt+S</strong></td>
+<td>Lijst met beschikbare diensten</td>
+</tr>
+<tr>
+<td><strong>Alt+P</strong></td>
+<td>Knop Zoeken</td>
+</tr>
+<tr>
+<td><strong>Alt+O</strong></td>
+<td>Knop Sluiten</td>
+</tr>
+<tr>
+<td><strong>Enter</strong></td>
+<td>Voert in het zoektermveld de zoekopdracht uit; in de lijst opent dubbelklikken (Enter) de geselecteerde dienst</td>
+</tr>
+<tr>
+<td><strong>Escape</strong></td>
+<td>Sluit het dialoogvenster</td>
+</tr>
+</tbody>
+</table>
+<p>U kunt het algemene invoercommando wijzigen via <strong>NVDA-menu → Opties → Invoercommando's → Academisch zoeken</strong>.</p>
+<h2 id="5-stapsgewijs-gebruik">5. Stapsgewijs gebruik</h2>
+<ol>
+<li>Druk op <strong>NVDA+Shift+P</strong>. Het dialoogvenster wordt geopend met de focus in het zoektermveld.</li>
+<li>Typ de zoekterm, bijvoorbeeld <code>responsabilidade civil inteligência artificial</code>.</li>
+<li>Druk op <strong>Alt+C</strong> en kies een categorie, bijvoorbeeld <em>Recht en wetgeving</em>.</li>
+<li>Druk op <strong>Alt+S</strong> en navigeer met de pijltoetsen naar de dienst, bijvoorbeeld <em>STF Jurisprudentie</em>.</li>
+<li>Druk op <strong>Enter</strong> (of <strong>Alt+P</strong>). De browser opent de resultatenpagina met de zoekterm al gecodeerd.</li>
+</ol>
+<blockquote>
+<p><strong>Tip.</strong> Terwijl u door de dienstenlijst beweegt, leest NVDA de naam van elke dienst voor. Diensten die geen zoekterm in de URL accepteren, zijn gemarkeerd met <strong>&quot;opent startpagina&quot;</strong>; hiervoor hoeft u geen zoekterm in te typen — de startpagina van de dienst wordt geopend.</p>
+</blockquote>
+<blockquote>
+<p><strong>Opmerking.</strong> Nadat u op Enter hebt gedrukt, wordt het dialoogvenster gesloten en kondigt NVDA aan welke dienst wordt geopend, bijvoorbeeld <code>Zoekopdracht openen voor STF Jurisprudentie</code>.</p>
+</blockquote>
+<h3 id="51-voorbeeld-een-juridische-stelling-zoeken-in-drie-databases">5.1 Voorbeeld: een juridische stelling zoeken in drie databases</h3>
+<ol>
+<li><strong>NVDA+Shift+P</strong> → typ <code>dano moral arbitramento</code> → categorie <em>Recht en wetgeving</em> → dienst <em>STF Jurisprudentie</em> → <strong>Enter</strong>.</li>
+<li>Druk opnieuw op <strong>NVDA+Shift+P</strong> → staat de term er al? Typ deze opnieuw → categorie <em>Wetenschappelijke databases en repositories</em> → dienst <em>SciELO (Wetenschappelijke artikelen)</em> → <strong>Enter</strong>.</li>
+<li>Herhaal dit voor <em>Google Scholar</em>.</li>
+</ol>
+<blockquote>
+<p><strong>Tip.</strong> Als u een zoekopdracht start met een leeg zoektermveld bij een dienst die een term vereist, meldt de add-on <code>Typ een zoekterm voordat u zoekt.</code> en wordt er niets geopend.</p>
+</blockquote>
+<h3 id="52-diensten-zonder-direct-zoeken">5.2 Diensten zonder direct zoeken</h3>
+<p>10 van de 55 diensten accepteren geen zoekterm in de URL: ze worden weergegeven als <strong>&quot;opent startpagina&quot;</strong> en openen rechtstreeks de pagina van de dienst (het zoektermveld is niet verplicht):</p>
+<ul>
+<li>Google Gemini, Grok AI, Tutor AI, ChatPDF</li>
+<li>CDC Wonder / VAERS</li>
+<li>ZeroGPT (AI-detector), Writer AI-detector, Ahrefs AI-humanizer, OCR Afbeelding naar tekst, Grafiati (ABNT-referentiegenerator)</li>
+</ul>
+<h2 id="6-categorieën-en-diensten-55-diensten">6. Categorieën en diensten (55 diensten)</h2>
+<h3 id="academische-ai-10-diensten">Academische AI (10 diensten)</h3>
+<p>Perplexity AI, Consensus AI, SciSpace (Onderwerpen), SciSpace (Parafraseren), ChatGPT, Google Gemini, Grok AI, Globe Engineer, Tutor AI, ChatPDF.</p>
+<h3 id="wetenschappelijke-databases-en-repositories-18-diensten">Wetenschappelijke databases en repositories (18 diensten)</h3>
+<p>Google Scholar, SciELO (Wetenschappelijke artikelen), SciELO (Overzichtsartikelen), SciELO Boeken, CAPES Tijdschriftenportaal, Braziliaanse Digitale Bibliotheek (BDTD), USP Tijdschriften, UniCesumar Tijdschriften, Open Library, Library of Congress, DOAJ, Elsevier, ArXiv, Semantic Scholar, OpenAlex Academic, CORE Onderzoek, OpenAIRE Europa, WorldCat.</p>
+<h3 id="recht-en-wetgeving-5-diensten">Recht en wetgeving (5 diensten)</h3>
+<p>Jusbrasil / Jus IA, STF Jurisprudentie, LexML Brazilië, Federale normen, JusDh (Mensenrechten).</p>
+<h3 id="statistieken-en-gezondheidsgegevens-9-diensten">Statistieken en gezondheidsgegevens (9 diensten)</h3>
+<p>IBGE Algemeen, IBGE Bibliotheek, IPEA Portaal, PubMed, JAMA Network, BVS Gezondheid, BVS Gezondheidseconomie, CDC Wonder / VAERS, MeSH-descriptoren.</p>
+<h3 id="geavanceerd-zoeken-en-dorks-7-diensten">Geavanceerd zoeken en dorks (7 diensten)</h3>
+<p>Google Drive Academische Dork, Google PDF Dork, FilePursuit E-books, Google Academische Examens, Docero (PDF-database), Internet Archive, Project Gutenberg.</p>
+<h3 id="productiviteitshulpmiddelen-6-diensten">Productiviteitshulpmiddelen (6 diensten)</h3>
+<p>ZeroGPT (AI-detector), Writer AI-detector, Ahrefs AI-humanizer, OCR Afbeelding naar tekst, Grafiati (ABNT-referentiegenerator), Braziliaans ISBN-agentschap.</p>
+<h2 id="7-configuratie">7. Configuratie</h2>
+<p>Er is geen instellingenpaneel: de add-on werkt met de ingebouwde catalogus. De algemene sneltoets kan worden gewijzigd via <strong>NVDA-menu → Opties → Invoercommando's → Academisch zoeken</strong>. Categorieën en diensten worden weergegeven in de taal van uw NVDA (de catalogus bevat vertalingen in 17 talen).</p>
+<h2 id="8-privacy">8. Privacy</h2>
+<p>De add-on doet zelf <strong>geen enkel netwerkverzoek</strong>. De add-on leest de ingetypte zoekterm, stelt de URL van de geselecteerde dienst samen en geeft deze door aan uw standaardbrowser. Wat daarna gebeurt, vindt plaats tussen de browser en de pagina van de dienst, precies alsof u de zoekopdracht daar zelf had ingetypt.</p>
+<h2 id="9-probleemoplossing">9. Probleemoplossing</h2>
+<ul>
+<li><strong>&quot;Fout: database met academische diensten niet beschikbaar.&quot;</strong> — het ingebouwde catalogusbestand ontbreekt of is ongeldig; installeer de add-on opnieuw.</li>
+<li><strong>&quot;Selecteer een geldige zoekdienst.&quot;</strong> — er is geen dienst geselecteerd in de lijst; navigeer met de pijltoetsen en probeer het opnieuw.</li>
+<li><strong>&quot;Typ een zoekterm voordat u zoekt.&quot;</strong> — de dienst vereist een zoekterm; typ deze in of kies een dienst met de markering &quot;opent startpagina&quot;.</li>
+<li><strong>&quot;De geselecteerde dienst heeft een ongeldige URL.&quot;</strong> — het catalogusitem is beschadigd; installeer de add-on opnieuw.</li>
+<li><strong>&quot;Kan de browser niet openen.&quot;</strong> — Windows heeft geen standaardbrowser ingesteld of de browser gaf een fout; stel een standaardbrowser in en probeer het opnieuw.</li>
+<li><strong>Het dialoogvenster wordt niet geopend</strong> — controleer of de add-on is ingeschakeld en of er geen ander dialoogvenster openstaat dat eerst moet worden gesloten.</li>
+</ul>
+<h2 id="10-versiegeschiedenis">10. Versiegeschiedenis</h2>
+<h3 id="100">1.0.0</h3>
+<ul>
+<li>Eerste uitgave met 6 categorieën en 55 diensten.</li>
+<li>Zoekdialoogvenster met keuze voor zoekterm, categorie en dienst; Enter om te zoeken.</li>
+<li>Diensten zonder direct zoeken via URL worden gemarkeerd en openen de startpagina.</li>
+<li>Interface en handleiding vertaald in 17 talen.</li>
+</ul>
+<h2 id="11-licentie">11. Licentie</h2>
+<p>GPL v2 — dezelfde licentie als NVDA.</p>
+<h2 id="12-erkenningen">12. Erkenningen</h2>
+<ul>
+<li>Auteur: Melhym Quemel — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a></li>
+</ul>
+
+    </main>
+</body>
+</html>

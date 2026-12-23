@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Search Explorer — دليل المستخدم</title>
+    <style>
+:root { --primary: #0056b3; --text: #222; --bg: #fafafa; --code-bg: #f0f0f0; }
+* { box-sizing: border-box; }
+body { font-family: sans-serif; line-height: 1.8; max-width: 860px; margin: 0 auto; padding: 20px; background: var(--bg); color: var(--text); }
+h1 { color: var(--primary); border-bottom: 3px solid var(--primary); padding-bottom: 8px; }
+h2 { color: var(--primary); margin-top: 34px; }
+h3 { color: #333; }
+a { color: var(--primary); }
+a:focus, a:hover { text-decoration: none; outline: 2px solid var(--primary); }
+code, kbd { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+kbd { border: 1px solid #ccc; box-shadow: 0 1px 0 #ccc; }
+pre { background: var(--code-bg); padding: 12px; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; }
+ul, ol { margin: 10px 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.note { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.warning { background: #f8d7da; border-left: 4px solid #dc3545; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.tip { background: #d1e7dd; border-left: 4px solid #198754; padding: 12px; margin: 15px 0; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) { background: #f4f4f4; }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary); color: #fff; padding: 8px; text-decoration: none; }
+.skip-link:focus { top: 0; }
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 4px 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">تخطَّ إلى المحتوى الرئيسي</a>
+
+    <header role="banner">
+        <h1>Academic Search Explorer — دليل المستخدم</h1>
+    </header>
+
+    <nav role="navigation" aria-label="جدول المحتويات">
+        <h2>جدول المحتويات</h2>
+        <ul>
+            <li><a href="#1-الوصف">1. الوصف</a></li>
+            <li><a href="#2-المتطلبات">2. المتطلبات</a></li>
+            <li><a href="#3-التثبيت">3. التثبيت</a></li>
+            <li><a href="#4-الأوامر-واختصارات-لوحة-المفاتيح">4. الأوامر واختصارات لوحة المفاتيح</a></li>
+            <li><a href="#5-دليل-الاستخدام-خطوة-بخطوة">5. دليل الاستخدام خطوة بخطوة</a></li>
+            <li><a href="#6-الفئات-والخدمات-55-خدمة">6. الفئات والخدمات (55 خدمة)</a></li>
+            <li><a href="#7-الإعدادات">7. الإعدادات</a></li>
+            <li><a href="#8-الخصوصية">8. الخصوصية</a></li>
+            <li><a href="#9-استكشاف-الأخطاء-وإصلاحها">9. استكشاف الأخطاء وإصلاحها</a></li>
+            <li><a href="#10-سجل-الإصدارات">10. سجل الإصدارات</a></li>
+            <li><a href="#11-الترخيص">11. الترخيص</a></li>
+            <li><a href="#12-الحقوق-والمساهمون">12. الحقوق والمساهمون</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" role="main">
+
+<p><strong>الإصدار 1.0.0</strong> · المؤلف: <strong>Melhym Quemel</strong> — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a> · <a href="https://github.com/mpquemel/academicsearch">صفحة المشروع</a></p>
+<h2 id="1-الوصف">1. الوصف</h2>
+<p><strong>Academic Search Explorer</strong> (<code>academicsearch</code>) هي إضافة برمجية لبرنامج NVDA تُسرّع البحث الأكاديمي والقانوني والعلمي عبر إرسال مصطلح البحث مباشرة إلى خدمات ويب ذات معاملات مخصّصة في متصفّحك الافتراضي.</p>
+<p>توفّر الإضافة مربع حوار للبحث يضم <strong>6 فئات</strong> و<strong>55 خدمة</strong> — مساعدي الذكاء الاصطناعي، وقواعد البيانات العلمية، والمصادر القانونية، والبيانات الإحصائية والصحية، والبحث المتقدّم (dorks)، وأدوات الإنتاجية — وتفتح صفحة البحث المناسبة مع ترميز المصطلح مسبقًا، فلا تحتاج إلى إعادة كتابته أبدًا.</p>
+<p>باختصار واحد فقط يمكنك:</p>
+<ul>
+<li>فتح مربع حوار البحث واختيار فئة (على سبيل المثال <em>القانون والتشريع</em>).</li>
+<li>اختيار خدمة (على سبيل المثال <em>أحكام STF القضائية</em> أو <em>Google Scholar</em>) والضغط على <strong>Enter</strong> — فيفتح المتصفّح صفحة النتائج متضمّنةً مصطلح البحث.</li>
+<li>بالنسبة للخدمات التي لا تقبل مصطلح بحث في عنوان URL (على سبيل المثال <em>ChatGPT</em> أو <em>ZeroGPT</em>)، فتح الصفحة الرئيسية للخدمة دون الحاجة إلى ملء حقل المصطلح.</li>
+</ul>
+<h2 id="2-المتطلبات">2. المتطلبات</h2>
+<ul>
+<li><strong>NVDA 2026.1 أو أحدث</strong> (Python 3.13, 64-bit).</li>
+<li><strong>Windows 10 أو أحدث</strong>.</li>
+<li><strong>متصفّح ويب افتراضي</strong> مُعيَّن في Windows (إذ تُفتح صفحة الخدمة فيه).</li>
+<li><strong>اتصال بالإنترنت</strong> لتحميل الصفحة في المتصفّح (الإضافة نفسها لا تُجري أي اتصالات بالشبكة).</li>
+</ul>
+<h2 id="3-التثبيت">3. التثبيت</h2>
+<ol>
+<li>نزّل الحزمة <code>academicSearch-1.0.0.nvda-addon</code>.</li>
+<li>افتح الملف مباشرة، أو انتقل إلى <strong>قائمة NVDA → أدوات → متجر الإضافات البرمجية → التثبيت من مصدر خارجي</strong> واختر الملف الذي نزّلته.</li>
+<li>أكّد رسالة التثبيت وأعد تشغيل NVDA عندما يُطلب منك ذلك.</li>
+<li>اضغط على <strong>NVDA+Shift+P</strong> لفتح مربع حوار البحث.</li>
+</ol>
+<p>لإزالة الإضافة لاحقًا: <strong>قائمة NVDA → أدوات → متجر الإضافات البرمجية → الإضافات المثبتة → Academic Search Explorer → إزالة</strong>.</p>
+<h2 id="4-الأوامر-واختصارات-لوحة-المفاتيح">4. الأوامر واختصارات لوحة المفاتيح</h2>
+<table>
+<thead>
+<tr>
+<th>الاختصار</th>
+<th>الفئة</th>
+<th>الإجراء</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVDA+Shift+P</strong></td>
+<td>البحث الأكاديمي</td>
+<td>يفتح مربع حوار <strong>Academic Search Explorer</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>داخل مربع الحوار:</p>
+<table>
+<thead>
+<tr>
+<th>الاختصار</th>
+<th>عنصر التحكّم</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Alt+T</strong></td>
+<td>حقل مصطلح البحث</td>
+</tr>
+<tr>
+<td><strong>Alt+C</strong></td>
+<td>القائمة المنسدلة للفئات</td>
+</tr>
+<tr>
+<td><strong>Alt+S</strong></td>
+<td>قائمة الخدمات المتاحة</td>
+</tr>
+<tr>
+<td><strong>Alt+P</strong></td>
+<td>زر البحث</td>
+</tr>
+<tr>
+<td><strong>Alt+O</strong></td>
+<td>زر الإغلاق</td>
+</tr>
+<tr>
+<td><strong>Enter</strong></td>
+<td>في حقل المصطلح، يُنفّذ البحث؛ وفي القائمة، النقر المزدوج (Enter) يفتح الخدمة المحدّدة</td>
+</tr>
+<tr>
+<td><strong>Escape</strong></td>
+<td>يغلق مربع الحوار</td>
+</tr>
+</tbody>
+</table>
+<p>يمكنك تغيير الاختصار العام من <strong>قائمة NVDA → تفضيلات → تخصيص اختصارات NVDA → البحث الأكاديمي</strong>.</p>
+<h2 id="5-دليل-الاستخدام-خطوة-بخطوة">5. دليل الاستخدام خطوة بخطوة</h2>
+<ol>
+<li>اضغط على <strong>NVDA+Shift+P</strong>. يُفتح مربع الحوار مع وضع التركيز في حقل مصطلح البحث.</li>
+<li>اكتب المصطلح، على سبيل المثال <code>responsabilidade civil inteligência artificial</code>.</li>
+<li>اضغط على <strong>Alt+C</strong> واختر فئة، على سبيل المثال <em>القانون والتشريع</em>.</li>
+<li>اضغط على <strong>Alt+S</strong> وتنقّل بمفاتيح الأسهم إلى الخدمة، على سبيل المثال <em>أحكام STF القضائية</em>.</li>
+<li>اضغط على <strong>Enter</strong> (أو <strong>Alt+P</strong>). يفتح المتصفّح صفحة النتائج مع ترميز المصطلح مسبقًا.</li>
+</ol>
+<blockquote>
+<p><strong>نصيحة.</strong> أثناء تنقّلك في قائمة الخدمات، يقرأ NVDA اسم كل خدمة. الخدمات التي لا تقبل مصطلح بحث في عنوان URL تحمل الوسم <strong>&quot;يفتح الصفحة الرئيسية&quot;</strong>؛ وبالنسبة لهذه الخدمات، لا تحتاج إلى كتابة مصطلح — بل تُفتح الصفحة الرئيسية للخدمة مباشرة.</p>
+</blockquote>
+<blockquote>
+<p><strong>ملاحظة.</strong> بعد الضغط على Enter، يُغلق مربع الحوار ويُعلن NVDA عن الخدمة الجاري فتحها، على سبيل المثال <code>جارٍ فتح البحث في أحكام STF القضائية</code>.</p>
+</blockquote>
+<h3 id="51-مثال-البحث-عن-أطروحة-قانونية-في-ثلاث-قواعد-بيانات">5.1 مثال: البحث عن أطروحة قانونية في ثلاث قواعد بيانات</h3>
+<ol>
+<li><strong>NVDA+Shift+P</strong> → اكتب <code>dano moral arbitramento</code> → الفئة <em>القانون والتشريع</em> → الخدمة <em>أحكام STF القضائية</em> → <strong>Enter</strong>.</li>
+<li>اضغط على <strong>NVDA+Shift+P</strong> مرة أخرى → هل المصطلح ما يزال موجودًا؟ أعد كتابته → الفئة <em>قواعد البيانات العلمية والمستودعات</em> → الخدمة <em>SciELO (مقالات علمية)</em> → <strong>Enter</strong>.</li>
+<li>كرّر الخطوات مع <em>Google Scholar</em>.</li>
+</ol>
+<blockquote>
+<p><strong>نصيحة.</strong> إذا بدأت البحث بمصطلح فارغ في خدمة تتطلّب مصطلحًا، تنطق الإضافة <code>اكتب مصطلح بحث قبل البحث.</code> ولا تفتح أي شيء.</p>
+</blockquote>
+<h3 id="52-خدمات-بدون-بحث-مباشر">5.2 خدمات بدون بحث مباشر</h3>
+<p>10 من أصل 55 خدمة لا تقبل مصطلح بحث في عنوان URL: فهي مُدرجة بالوسم <strong>&quot;يفتح الصفحة الرئيسية&quot;</strong> وتفتح صفحة الخدمة مباشرة (حقل المصطلح غير مطلوب):</p>
+<ul>
+<li>Google Gemini, Grok AI, Tutor AI, ChatPDF</li>
+<li>CDC Wonder / VAERS</li>
+<li>ZeroGPT (كاشف الذكاء الاصطناعي), Writer (كاشف الذكاء الاصطناعي), Ahrefs (أنسنة نصوص الذكاء الاصطناعي), OCR تحويل الصورة إلى نص, Grafiati (توثيق مراجع ABNT)</li>
+</ul>
+<h2 id="6-الفئات-والخدمات-55-خدمة">6. الفئات والخدمات (55 خدمة)</h2>
+<h3 id="الذكاء-الاصطناعي-الأكاديمي-10-خدمات">الذكاء الاصطناعي الأكاديمي (10 خدمات)</h3>
+<p>Perplexity AI, Consensus AI, SciSpace (الموضوعات), SciSpace (إعادة الصياغة), ChatGPT, Google Gemini, Grok AI, Globe Engineer, Tutor AI, ChatPDF.</p>
+<h3 id="قواعد-البيانات-العلمية-والمستودعات-18-خدمة">قواعد البيانات العلمية والمستودعات (18 خدمة)</h3>
+<p>Google Scholar, SciELO (مقالات علمية), SciELO (مقالات مراجعة), كتب SciELO, بوابة دوريات CAPES, المكتبة الرقمية البرازيلية (BDTD), دوريات USP, دوريات UniCesumar, Open Library, Library of Congress, DOAJ, Elsevier, ArXiv, Semantic Scholar, OpenAlex Academic, CORE للأبحاث, OpenAIRE Europe, WorldCat.</p>
+<h3 id="القانون-والتشريع-5-خدمات">القانون والتشريع (5 خدمات)</h3>
+<p>Jusbrasil / Jus IA, أحكام STF القضائية, LexML البرازيل, المعايير الفيدرالية, JusDh (حقوق الإنسان).</p>
+<h3 id="البيانات-الإحصائية-والصحية-9-خدمات">البيانات الإحصائية والصحية (9 خدمات)</h3>
+<p>IBGE العام, مكتبة IBGE, بوابة IPEA, PubMed, شبكة JAMA, BVS للصحة, BVS لاقتصاديات الصحة, CDC Wonder / VAERS, واصفات MeSH.</p>
+<h3 id="البحث-المتقدم-وعمليات-dorks-7-خدمات">البحث المتقدّم وعمليات Dorks (7 خدمات)</h3>
+<p>بحث Google Drive الأكاديمي (Dork), بحث Google لملفات PDF (Dork), كتب FilePursuit الإلكترونية, امتحانات Google الأكاديمية, Docero (قاعدة PDF), Internet Archive, Project Gutenberg.</p>
+<h3 id="أدوات-الإنتاجية-6-خدمات">أدوات الإنتاجية (6 خدمات)</h3>
+<p>ZeroGPT (كاشف الذكاء الاصطناعي), Writer (كاشف الذكاء الاصطناعي), Ahrefs (أنسنة نصوص الذكاء الاصطناعي), OCR تحويل الصورة إلى نص, Grafiati (توثيق مراجع ABNT), وكالة ISBN البرازيلية.</p>
+<h2 id="7-الإعدادات">7. الإعدادات</h2>
+<p>لا توجد لوحة إعدادات: تعمل الإضافة باستخدام الفهرس المُضمَّن. يمكن تغيير الاختصار العام من <strong>قائمة NVDA → تفضيلات → تخصيص اختصارات NVDA → البحث الأكاديمي</strong>. تُعرَض الفئات والخدمات بلغة برنامج NVDA لديك (يحتوي الفهرس على ترجمات بـ 17 لغة).</p>
+<h2 id="8-الخصوصية">8. الخصوصية</h2>
+<p>لا تُجري الإضافة <strong>أي طلبات شبكة بنفسها</strong>. فهي تقرأ المصطلح الذي كتبته، وتُنشئ عنوان URL للخدمة المحدّدة، وتُسلّمه إلى متصفّحك الافتراضي. وكل ما يحدث بعد ذلك يكون بين المتصفّح وصفحة الخدمة، تمامًا كما لو كنتَ قد كتبتَ البحث هناك مباشرة.</p>
+<h2 id="9-استكشاف-الأخطاء-وإصلاحها">9. استكشاف الأخطاء وإصلاحها</h2>
+<ul>
+<li><strong>&quot;خطأ: قاعدة بيانات الخدمات الأكاديمية غير متوفّرة.&quot;</strong> — ملف الفهرس المُضمَّن مفقود أو غير صالح؛ أعد تثبيت الإضافة.</li>
+<li><strong>&quot;اختر خدمة بحث صالحة.&quot;</strong> — لم يتم تحديد أي خدمة في القائمة؛ تنقّل بمفاتيح الأسهم وحاول مرة أخرى.</li>
+<li><strong>&quot;اكتب مصطلح بحث قبل البحث.&quot;</strong> — الخدمة تتطلّب مصطلحًا؛ اكتبه أو اختر خدمة تحمل الوسم &quot;يفتح الصفحة الرئيسية&quot;.</li>
+<li><strong>&quot;الخدمة المحدّدة تحتوي على عنوان URL غير صالح.&quot;</strong> — مُدخَلة الفهرس تالفة؛ أعد تثبيت الإضافة.</li>
+<li><strong>&quot;تعذّر فتح المتصفّح.&quot;</strong> — لم يتم تعيين متصفّح افتراضي في Windows أو فشل المتصفّح في الفتح؛ عيّن متصفّحًا افتراضيًا وحاول مرة أخرى.</li>
+<li><strong>مربع الحوار لا يُفتح</strong> — تحقّق من أن الإضافة مُفعَّلة وأنه لا يوجد مربع حوار آخر مفتوح بانتظار الإغلاق.</li>
+</ul>
+<h2 id="10-سجل-الإصدارات">10. سجل الإصدارات</h2>
+<h3 id="100">1.0.0</h3>
+<ul>
+<li>الإصدار الأوّلي مع 6 فئات و55 خدمة.</li>
+<li>مربع حوار للبحث مع اختيار المصطلح والفئة والخدمة؛ ومفتاح Enter لتنفيذ البحث.</li>
+<li>الخدمات التي لا تدعم البحث المباشر عبر عنوان URL تحمل وسمًا خاصًا وتفتح الصفحة الرئيسية.</li>
+<li>ترجمة الواجهة ودليل المستخدم إلى 17 لغة.</li>
+</ul>
+<h2 id="11-الترخيص">11. الترخيص</h2>
+<p>GPL v2 — نفس ترخيص NVDA.</p>
+<h2 id="12-الحقوق-والمساهمون">12. الحقوق والمساهمون</h2>
+<ul>
+<li>المؤلف: Melhym Quemel — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a></li>
+</ul>
+
+    </main>
+</body>
+</html>

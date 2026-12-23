@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Search Explorer — Användarhandbok</title>
+    <style>
+:root { --primary: #0056b3; --text: #222; --bg: #fafafa; --code-bg: #f0f0f0; }
+* { box-sizing: border-box; }
+body { font-family: sans-serif; line-height: 1.8; max-width: 860px; margin: 0 auto; padding: 20px; background: var(--bg); color: var(--text); }
+h1 { color: var(--primary); border-bottom: 3px solid var(--primary); padding-bottom: 8px; }
+h2 { color: var(--primary); margin-top: 34px; }
+h3 { color: #333; }
+a { color: var(--primary); }
+a:focus, a:hover { text-decoration: none; outline: 2px solid var(--primary); }
+code, kbd { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+kbd { border: 1px solid #ccc; box-shadow: 0 1px 0 #ccc; }
+pre { background: var(--code-bg); padding: 12px; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; }
+ul, ol { margin: 10px 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.note { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.warning { background: #f8d7da; border-left: 4px solid #dc3545; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.tip { background: #d1e7dd; border-left: 4px solid #198754; padding: 12px; margin: 15px 0; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) { background: #f4f4f4; }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary); color: #fff; padding: 8px; text-decoration: none; }
+.skip-link:focus { top: 0; }
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 4px 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Hoppa till huvudinnehåll</a>
+
+    <header role="banner">
+        <h1>Academic Search Explorer — Användarhandbok</h1>
+    </header>
+
+    <nav role="navigation" aria-label="Innehållsförteckning">
+        <h2>Innehållsförteckning</h2>
+        <ul>
+            <li><a href="#1-beskrivning">1. Beskrivning</a></li>
+            <li><a href="#2-krav">2. Krav</a></li>
+            <li><a href="#3-installation">3. Installation</a></li>
+            <li><a href="#4-kommandon-och-kortkommandon">4. Kommandon och kortkommandon</a></li>
+            <li><a href="#5-steg-för-steg-användning">5. Steg-för-steg-användning</a></li>
+            <li><a href="#6-kategorier-och-tjänster-55-tjänster">6. Kategorier och tjänster (55 tjänster)</a></li>
+            <li><a href="#7-konfiguration">7. Konfiguration</a></li>
+            <li><a href="#8-integritet">8. Integritet</a></li>
+            <li><a href="#9-felsökning">9. Felsökning</a></li>
+            <li><a href="#10-versionshistorik">10. Versionshistorik</a></li>
+            <li><a href="#11-licens">11. Licens</a></li>
+            <li><a href="#12-medverkande">12. Medverkande</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" role="main">
+
+<p><strong>Version 1.0.0</strong> · Författare: <strong>Melhym Quemel</strong> — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a> · <a href="https://github.com/mpquemel/academicsearch">Projektsida</a></p>
+<h2 id="1-beskrivning">1. Beskrivning</h2>
+<p><strong>Academic Search Explorer</strong> (<code>academicsearch</code>) är ett NVDA-tillägg som snabbar upp akademisk, juridisk och vetenskaplig informationssökning genom att skicka en sökterm direkt till parametriserade webbtjänster i din standardwebbläsare.</p>
+<p>Det erbjuder en sökdialog med <strong>6 kategorier</strong> och <strong>55 tjänster</strong> — AI-assistenter, vetenskapliga databaser, juridiska källor, statistik- och hälsodata, avancerad sökning (dorks) och produktivitetsverktyg — och öppnar rätt söksida med söktermen redan kodad, så att du aldrig behöver skriva om den.</p>
+<p>Med ett enda kortkommando kan du:</p>
+<ul>
+<li>Öppna sökdialogen och välja en kategori (till exempel <em>Juridik och lagstiftning</em>).</li>
+<li>Välja en tjänst (till exempel <em>STF Rättspraxis</em> eller <em>Google Scholar</em>) och trycka på <strong>Enter</strong> — webbläsaren öppnar resultatsidan med din sökterm.</li>
+<li>För tjänster som inte tar emot en sökterm i URL:en (till exempel <em>ChatGPT</em> eller <em>ZeroGPT</em>), öppna tjänstens startsida utan att söktermsfältet krävs.</li>
+</ul>
+<h2 id="2-krav">2. Krav</h2>
+<ul>
+<li><strong>NVDA 2026.1 eller senare</strong> (Python 3.13, 64-bit).</li>
+<li><strong>Windows 10 eller senare</strong>.</li>
+<li>En <strong>standardwebbläsare</strong> inställd i Windows (tjänstens sida öppnas där).</li>
+<li><strong>Internetanslutning</strong> för att ladda sidan i webbläsaren (tillägget självt gör inga nätverksanrop).</li>
+</ul>
+<h2 id="3-installation">3. Installation</h2>
+<ol>
+<li>Ladda ner paketet <code>academicSearch-1.0.0.nvda-addon</code>.</li>
+<li>Öppna filen direkt, eller gå till <strong>NVDA-menyn → Verktyg → Tilläggsbutik → Installera från extern källa</strong> och välj den nedladdade filen.</li>
+<li>Bekräfta installationsfrågan och starta om NVDA när du uppmanas.</li>
+<li>Tryck på <strong>NVDA+Shift+P</strong> för att öppna sökdialogen.</li>
+</ol>
+<p>För att ta bort tillägget senare: <strong>NVDA-menyn → Verktyg → Tilläggsbutik → Installerade tillägg → Academic Search Explorer → Ta bort</strong>.</p>
+<h2 id="4-kommandon-och-kortkommandon">4. Kommandon och kortkommandon</h2>
+<table>
+<thead>
+<tr>
+<th>Kortkommando</th>
+<th>Kategori</th>
+<th>Åtgärd</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVDA+Shift+P</strong></td>
+<td>Akademisk sökning</td>
+<td>Öppnar dialogen <strong>Academic Search Explorer</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>Inuti dialogen:</p>
+<table>
+<thead>
+<tr>
+<th>Kortkommando</th>
+<th>Kontroll</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Alt+T</strong></td>
+<td>Fält för sökterm</td>
+</tr>
+<tr>
+<td><strong>Alt+C</strong></td>
+<td>Rullgardinslista för kategori</td>
+</tr>
+<tr>
+<td><strong>Alt+S</strong></td>
+<td>Lista över tillgängliga tjänster</td>
+</tr>
+<tr>
+<td><strong>Alt+P</strong></td>
+<td>Knappen Sök</td>
+</tr>
+<tr>
+<td><strong>Alt+O</strong></td>
+<td>Knappen Stäng</td>
+</tr>
+<tr>
+<td><strong>Enter</strong></td>
+<td>I söktermsfältet körs sökningen; i listan öppnar dubbelklick (Enter) den valda tjänsten</td>
+</tr>
+<tr>
+<td><strong>Escape</strong></td>
+<td>Stänger dialogen</td>
+</tr>
+</tbody>
+</table>
+<p>Du kan ändra den globala gesten i <strong>NVDA-menyn → Inställningar → Inmatningsgester → Akademisk sökning</strong>.</p>
+<h2 id="5-steg-för-steg-användning">5. Steg-för-steg-användning</h2>
+<ol>
+<li>Tryck på <strong>NVDA+Shift+P</strong>. Dialogen öppnas med fokus i söktermsfältet.</li>
+<li>Skriv söktermen, till exempel <code>responsabilidade civil inteligência artificial</code>.</li>
+<li>Tryck på <strong>Alt+C</strong> och välj en kategori, till exempel <em>Juridik och lagstiftning</em>.</li>
+<li>Tryck på <strong>Alt+S</strong> och förflytta dig med piltangenterna till tjänsten, till exempel <em>STF Rättspraxis</em>.</li>
+<li>Tryck på <strong>Enter</strong> (eller <strong>Alt+P</strong>). Webbläsaren öppnar resultatsidan med söktermen redan kodad.</li>
+</ol>
+<blockquote>
+<p><strong>Tips.</strong> Medan du navigerar i tjänstelistan läser NVDA upp namnet på varje tjänst. Tjänster som inte tar emot en sökterm i URL:en är märkta <strong>&quot;öppnar startsidan&quot;</strong>; för dessa behöver du inte skriva någon sökterm — tjänstens startsida öppnas.</p>
+</blockquote>
+<blockquote>
+<p><strong>Obs.</strong> När du trycker på Enter stängs dialogen och NVDA meddelar vilken tjänst som öppnas, till exempel <code>Öppnar sökning för STF Rättspraxis</code>.</p>
+</blockquote>
+<h3 id="51-exempel-söka-en-juridisk-tes-i-tre-databaser">5.1 Exempel: söka en juridisk tes i tre databaser</h3>
+<ol>
+<li><strong>NVDA+Shift+P</strong> → skriv <code>dano moral arbitramento</code> → kategori <em>Juridik och lagstiftning</em> → tjänst <em>STF Rättspraxis</em> → <strong>Enter</strong>.</li>
+<li>Tryck på <strong>NVDA+Shift+P</strong> igen → finns söktermen redan där? Skriv om den → kategori <em>Vetenskapliga databaser och arkiv</em> → tjänst <em>SciELO (Vetenskapliga artiklar)</em> → <strong>Enter</strong>.</li>
+<li>Upprepa för <em>Google Scholar</em>.</li>
+</ol>
+<blockquote>
+<p><strong>Tips.</strong> Om du startar en sökning med tom sökterm i en tjänst som kräver en sökterm säger tillägget <code>Skriv en sökterm innan du söker.</code> och öppnar ingenting.</p>
+</blockquote>
+<h3 id="52-tjänster-utan-direktsökning">5.2 Tjänster utan direktsökning</h3>
+<p>10 av de 55 tjänsterna tar inte emot någon sökterm i URL:en: de listas som <strong>&quot;öppnar startsidan&quot;</strong> och öppnar tjänstens sida direkt (söktermsfältet krävs inte):</p>
+<ul>
+<li>Google Gemini, Grok AI, Tutor AI, ChatPDF</li>
+<li>CDC Wonder / VAERS</li>
+<li>ZeroGPT (AI-detektor), Writer AI-detektor, Ahrefs AI-humaniserare, OCR Bild till text, Grafiati (ABNT-referensverktyg)</li>
+</ul>
+<h2 id="6-kategorier-och-tjänster-55-tjänster">6. Kategorier och tjänster (55 tjänster)</h2>
+<h3 id="akademisk-ai-10-tjänster">Akademisk AI (10 tjänster)</h3>
+<p>Perplexity AI, Consensus AI, SciSpace (Ämnen), SciSpace (Parafrasering), ChatGPT, Google Gemini, Grok AI, Globe Engineer, Tutor AI, ChatPDF.</p>
+<h3 id="vetenskapliga-databaser-och-arkiv-18-tjänster">Vetenskapliga databaser och arkiv (18 tjänster)</h3>
+<p>Google Scholar, SciELO (Vetenskapliga artiklar), SciELO (Översiktsartiklar), SciELO Böcker, CAPES Tidskriftsportal, Brasilianska digitala biblioteket (BDTD), USP Tidskrifter, UniCesumar Tidskrifter, Open Library, Library of Congress, DOAJ, Elsevier, ArXiv, Semantic Scholar, OpenAlex Academic, CORE Forskning, OpenAIRE Europe, WorldCat.</p>
+<h3 id="juridik-och-lagstiftning-5-tjänster">Juridik och lagstiftning (5 tjänster)</h3>
+<p>Jusbrasil / Jus IA, STF Rättspraxis, LexML Brasilien, Federala normer, JusDh (Mänskliga rättigheter).</p>
+<h3 id="statistik-och-hälsodata-9-tjänster">Statistik och hälsodata (9 tjänster)</h3>
+<p>IBGE Allmänt, IBGE Bibliotek, IPEA Portal, PubMed, JAMA Network, BVS Hälsa, BVS Hälsoekonomi, CDC Wonder / VAERS, MeSH-deskriptorer.</p>
+<h3 id="avancerad-sökning-och-dorks-7-tjänster">Avancerad sökning och dorks (7 tjänster)</h3>
+<p>Google Drive Akademisk Dork, Google PDF Dork, FilePursuit E-böcker, Google Akademiska prov, Docero (PDF-databas), Internet Archive, Project Gutenberg.</p>
+<h3 id="produktivitetsverktyg-6-tjänster">Produktivitetsverktyg (6 tjänster)</h3>
+<p>ZeroGPT (AI-detektor), Writer AI-detektor, Ahrefs AI-humaniserare, OCR Bild till text, Grafiati (ABNT-referensverktyg), Brasilianska ISBN-byrån.</p>
+<h2 id="7-konfiguration">7. Konfiguration</h2>
+<p>Det finns ingen inställningspanel: tillägget fungerar med den inbyggda katalogen. Det globala kortkommandot kan ändras i <strong>NVDA-menyn → Inställningar → Inmatningsgester → Akademisk sökning</strong>. Kategorier och tjänster visas på ditt NVDA-språk (katalogen har översättningar på 17 språk).</p>
+<h2 id="8-integritet">8. Integritet</h2>
+<p>Tillägget gör <strong>inga egna nätverksförfrågningar</strong>. Det läser söktermen du skrev in, bygger URL:en för den valda tjänsten och skickar den till din standardwebbläsare. Vad som händer därefter sker mellan webbläsaren och tjänstens sida, precis som om du hade skrivit in sökningen där.</p>
+<h2 id="9-felsökning">9. Felsökning</h2>
+<ul>
+<li><strong>&quot;Fel: databasen för akademiska tjänster är otillgänglig.&quot;</strong> — den inbyggda katalogfilen saknas eller är ogiltig; installera om tillägget.</li>
+<li><strong>&quot;Välj en giltig söktjänst.&quot;</strong> — ingen tjänst är vald i listan; förflytta dig med piltangenterna och försök igen.</li>
+<li><strong>&quot;Skriv en sökterm innan du söker.&quot;</strong> — tjänsten kräver en sökterm; skriv in den eller välj en tjänst märkt &quot;öppnar startsidan&quot;.</li>
+<li><strong>&quot;Den valda tjänsten har en ogiltig URL.&quot;</strong> — katalogposten är skadad; installera om tillägget.</li>
+<li><strong>&quot;Kunde inte öppna webbläsaren.&quot;</strong> — Windows har ingen standardwebbläsare konfigurerad eller webbläsaren misslyckades; ange en standardwebbläsare och försök igen.</li>
+<li><strong>Dialogen öppnas inte</strong> — kontrollera att tillägget är aktiverat och att ingen annan dialog väntar på att stängas.</li>
+</ul>
+<h2 id="10-versionshistorik">10. Versionshistorik</h2>
+<h3 id="100">1.0.0</h3>
+<ul>
+<li>Första utgåvan med 6 kategorier och 55 tjänster.</li>
+<li>Sökdialog med val av sökterm, kategori och tjänst; Enter för att söka.</li>
+<li>Tjänster utan direkt URL-sökning är markerade och öppnar startsidan.</li>
+<li>Gränssnitt och handbok översatta till 17 språk.</li>
+</ul>
+<h2 id="11-licens">11. Licens</h2>
+<p>GPL v2 — samma licens som NVDA.</p>
+<h2 id="12-medverkande">12. Medverkande</h2>
+<ul>
+<li>Författare: Melhym Quemel — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a></li>
+</ul>
+
+    </main>
+</body>
+</html>

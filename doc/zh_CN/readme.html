@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Search Explorer — 用户手册</title>
+    <style>
+:root { --primary: #0056b3; --text: #222; --bg: #fafafa; --code-bg: #f0f0f0; }
+* { box-sizing: border-box; }
+body { font-family: sans-serif; line-height: 1.8; max-width: 860px; margin: 0 auto; padding: 20px; background: var(--bg); color: var(--text); }
+h1 { color: var(--primary); border-bottom: 3px solid var(--primary); padding-bottom: 8px; }
+h2 { color: var(--primary); margin-top: 34px; }
+h3 { color: #333; }
+a { color: var(--primary); }
+a:focus, a:hover { text-decoration: none; outline: 2px solid var(--primary); }
+code, kbd { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+kbd { border: 1px solid #ccc; box-shadow: 0 1px 0 #ccc; }
+pre { background: var(--code-bg); padding: 12px; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; }
+ul, ol { margin: 10px 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.note { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.warning { background: #f8d7da; border-left: 4px solid #dc3545; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.tip { background: #d1e7dd; border-left: 4px solid #198754; padding: 12px; margin: 15px 0; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) { background: #f4f4f4; }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary); color: #fff; padding: 8px; text-decoration: none; }
+.skip-link:focus { top: 0; }
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 4px 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">跳转到主要内容</a>
+
+    <header role="banner">
+        <h1>Academic Search Explorer — 用户手册</h1>
+    </header>
+
+    <nav role="navigation" aria-label="目录">
+        <h2>目录</h2>
+        <ul>
+            <li><a href="#1-简介">1. 简介</a></li>
+            <li><a href="#2-系统要求">2. 系统要求</a></li>
+            <li><a href="#3-安装">3. 安装</a></li>
+            <li><a href="#4-命令与快捷键">4. 命令与快捷键</a></li>
+            <li><a href="#5-分步使用指南">5. 分步使用指南</a></li>
+            <li><a href="#6-分类与服务55-项服务">6. 分类与服务（55 项服务）</a></li>
+            <li><a href="#7-配置">7. 配置</a></li>
+            <li><a href="#8-隐私">8. 隐私</a></li>
+            <li><a href="#9-故障排除">9. 故障排除</a></li>
+            <li><a href="#10-版本历史">10. 版本历史</a></li>
+            <li><a href="#11-许可证">11. 许可证</a></li>
+            <li><a href="#12-致谢">12. 致谢</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" role="main">
+
+<p><strong>版本 1.0.0</strong> · 作者：<strong>Melhym Quemel</strong> — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a> · <a href="https://github.com/mpquemel/academicsearch">项目主页</a></p>
+<h2 id="1-简介">1. 简介</h2>
+<p><strong>Academic Search Explorer</strong>（<code>academicsearch</code>）是一款 NVDA 插件，可将搜索词直接发送到默认浏览器中的参数化网络服务，从而加快学术、法律和科学研究检索速度。</p>
+<p>它提供一个包含 <strong>6 个分类</strong> 和 <strong>55 项服务</strong> 的搜索对话框——涵盖 AI 助手、科学数据库、法律文献来源、统计与健康数据、高级搜索（dorks）以及效率工具——并直接打开已自动编码搜索词的对应搜索页面，无需重复输入。</p>
+<p>只需一个快捷键，您就可以：</p>
+<ul>
+<li>打开搜索对话框并选择一个分类（例如 <em>法律与法规</em>）。</li>
+<li>选择一项服务（例如 <em>STF 判例</em> 或 <em>Google 学术</em>）并按 <strong>Enter</strong>——浏览器将打开包含您搜索词的结果页面。</li>
+<li>对于不支持在 URL 中传递搜索词的服务（例如 <em>ChatGPT</em> 或 <em>ZeroGPT</em>），无需填写搜索词即可直接打开该服务的主页。</li>
+</ul>
+<h2 id="2-系统要求">2. 系统要求</h2>
+<ul>
+<li><strong>NVDA 2026.1 或更高版本</strong>（Python 3.13，64-bit）。</li>
+<li><strong>Windows 10 或更高版本</strong>。</li>
+<li>在 Windows 中设置的 <strong>默认网页浏览器</strong>（服务页面将在其中打开）。</li>
+<li><strong>互联网连接</strong>，用于在浏览器中加载页面（插件本身不发起任何网络请求）。</li>
+</ul>
+<h2 id="3-安装">3. 安装</h2>
+<ol>
+<li>下载 <code>academicSearch-1.0.0.nvda-addon</code> 安装包。</li>
+<li>直接打开该文件，或前往 <strong>NVDA 菜单 → 工具 → 插件商店 → 从外部来源安装</strong> 并选择下载的文件。</li>
+<li>确认安装提示，并在系统提示时重启 NVDA。</li>
+<li>按 <strong>NVDA+Shift+P</strong> 打开搜索对话框。</li>
+</ol>
+<p>如需日后移除：<strong>NVDA 菜单 → 工具 → 插件商店 → 已安装的插件 → Academic Search Explorer → 移除</strong>。</p>
+<h2 id="4-命令与快捷键">4. 命令与快捷键</h2>
+<table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>分类</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVDA+Shift+P</strong></td>
+<td>学术搜索</td>
+<td>打开 <strong>Academic Search Explorer</strong> 对话框。</td>
+</tr>
+</tbody>
+</table>
+<p>对话框内快捷键：</p>
+<table>
+<thead>
+<tr>
+<th>快捷键</th>
+<th>控件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Alt+T</strong></td>
+<td>搜索词输入框</td>
+</tr>
+<tr>
+<td><strong>Alt+C</strong></td>
+<td>分类下拉列表</td>
+</tr>
+<tr>
+<td><strong>Alt+S</strong></td>
+<td>可用服务列表</td>
+</tr>
+<tr>
+<td><strong>Alt+P</strong></td>
+<td>搜索按钮</td>
+</tr>
+<tr>
+<td><strong>Alt+O</strong></td>
+<td>关闭按钮</td>
+</tr>
+<tr>
+<td><strong>Enter</strong></td>
+<td>在搜索词输入框中执行搜索；在列表中双击（Enter）打开所选服务</td>
+</tr>
+<tr>
+<td><strong>Escape</strong></td>
+<td>关闭对话框</td>
+</tr>
+</tbody>
+</table>
+<p>您可以在 <strong>NVDA 菜单 → 选项 → 按键与手势 → 学术搜索</strong> 中更改全局快捷键。</p>
+<h2 id="5-分步使用指南">5. 分步使用指南</h2>
+<ol>
+<li>按 <strong>NVDA+Shift+P</strong>。对话框打开，焦点位于搜索词输入框中。</li>
+<li>输入搜索词，例如 <code>responsabilidade civil inteligência artificial</code>。</li>
+<li>按 <strong>Alt+C</strong> 并选择一个分类，例如 <em>法律与法规</em>。</li>
+<li>按 <strong>Alt+S</strong> 并使用方向键移动到目标服务，例如 <em>STF 判例</em>。</li>
+<li>按 <strong>Enter</strong>（或 <strong>Alt+P</strong>）。浏览器将打开已对搜索词进行编码的结果页面。</li>
+</ol>
+<blockquote>
+<p><strong>提示。</strong> 在服务列表中移动时，NVDA 会朗读每项服务的名称。不支持在 URL 中传递搜索词的服务会标记为 <strong>“打开主页”</strong>；对于此类服务，您无需输入搜索词——将直接打开服务主页。</p>
+</blockquote>
+<blockquote>
+<p><strong>注意。</strong> 按下 Enter 后，对话框将关闭，NVDA 会播报正在打开的服务，例如 <code>正在打开 STF 判例 的搜索</code>。</p>
+</blockquote>
+<h3 id="51-示例在三个数据库中检索法律论题">5.1 示例：在三个数据库中检索法律论题</h3>
+<ol>
+<li><strong>NVDA+Shift+P</strong> → 输入 <code>dano moral arbitramento</code> → 分类 <em>法律与法规</em> → 服务 <em>STF 判例</em> → <strong>Enter</strong>。</li>
+<li>再次按 <strong>NVDA+Shift+P</strong> → 搜索词还在吗？重新输入 → 分类 <em>科学数据库与知识库</em> → 服务 <em>SciELO（科学论文）</em> → <strong>Enter</strong>。</li>
+<li>对 <em>Google 学术</em> 重复上述步骤。</li>
+</ol>
+<blockquote>
+<p><strong>提示。</strong> 如果在需要搜索词的服务上以空搜索词发起检索，插件会提示 <code>请在搜索前输入搜索词。</code> 且不会打开任何页面。</p>
+</blockquote>
+<h3 id="52-不支持直接搜索的服务">5.2 不支持直接搜索的服务</h3>
+<p>55 项服务中有 10 项不支持在 URL 中传递搜索词：它们会显示为 <strong>“打开主页”</strong> 并直接打开服务页面（不要求填写搜索词）：</p>
+<ul>
+<li>Google Gemini、Grok AI、Tutor AI、ChatPDF</li>
+<li>CDC Wonder / VAERS</li>
+<li>ZeroGPT（AI 检测器）、Writer AI 检测器、Ahrefs AI 文本人性化工具、OCR 图片转文字、Grafiati（ABNT 参考文献生成）</li>
+</ul>
+<h2 id="6-分类与服务55-项服务">6. 分类与服务（55 项服务）</h2>
+<h3 id="学术-ai10-项服务">学术 AI（10 项服务）</h3>
+<p>Perplexity AI、Consensus AI、SciSpace（主题）、SciSpace（改写）、ChatGPT、Google Gemini、Grok AI、Globe Engineer、Tutor AI、ChatPDF。</p>
+<h3 id="科学数据库与知识库18-项服务">科学数据库与知识库（18 项服务）</h3>
+<p>Google 学术、SciELO（科学论文）、SciELO（综述文章）、SciELO 图书、CAPES 期刊门户、巴西数字图书馆（BDTD）、USP 期刊、UniCesumar 期刊、Open Library、Library of Congress、DOAJ、Elsevier、ArXiv、Semantic Scholar、OpenAlex 学术、CORE 研究、OpenAIRE 欧洲、WorldCat。</p>
+<h3 id="法律与法规5-项服务">法律与法规（5 项服务）</h3>
+<p>Jusbrasil / Jus IA、STF 判例、LexML 巴西、联邦法规、JusDh（人权）。</p>
+<h3 id="统计与健康数据9-项服务">统计与健康数据（9 项服务）</h3>
+<p>IBGE 综合、IBGE 图书馆、IPEA 门户、PubMed、JAMA Network、BVS 健康、BVS 卫生经济学、CDC Wonder / VAERS、MeSH 主题词。</p>
+<h3 id="高级搜索与-dorks7-项服务">高级搜索与 Dorks（7 项服务）</h3>
+<p>Google Drive 学术 Dork、Google PDF Dork、FilePursuit 电子书、Google 学术考试、Docero（PDF 库）、Internet Archive、Project Gutenberg。</p>
+<h3 id="效率工具6-项服务">效率工具（6 项服务）</h3>
+<p>ZeroGPT（AI 检测器）、Writer AI 检测器、Ahrefs AI 文本人性化工具、OCR 图片转文字、Grafiati（ABNT 参考文献生成）、巴西 ISBN 机构。</p>
+<h2 id="7-配置">7. 配置</h2>
+<p>本插件没有设置面板，直接通过内置目录运行。全局快捷键可在 <strong>NVDA 菜单 → 选项 → 按键与手势 → 学术搜索</strong> 中更改。分类与服务将按您所用 NVDA 的语言显示（内置目录提供 17 种语言翻译）。</p>
+<h2 id="8-隐私">8. 隐私</h2>
+<p>本插件本身 <strong>不发起任何网络请求</strong>。它仅读取您输入的搜索词，构建所选服务的 URL，并将其交给默认浏览器打开。此后的所有交互均在浏览器与服务网页之间进行，与您在浏览器中直接输入搜索词完全一致。</p>
+<h2 id="9-故障排除">9. 故障排除</h2>
+<ul>
+<li><strong>“错误：学术服务数据库不可用。”</strong> — 内置目录文件缺失或无效；请重新安装插件。</li>
+<li><strong>“请选择有效的搜索服务。”</strong> — 列表中未选中任何服务；请使用方向键选择后重试。</li>
+<li><strong>“请在搜索前输入搜索词。”</strong> — 该服务需要搜索词；请输入搜索词，或选择标记为“打开主页”的服务。</li>
+<li><strong>“所选服务的 URL 无效。”</strong> — 目录条目已损坏；请重新安装插件。</li>
+<li><strong>“无法打开浏览器。”</strong> — Windows 未配置默认浏览器或浏览器启动失败；请设置默认浏览器后重试。</li>
+<li><strong>对话框无法打开</strong> — 请检查插件是否已启用，并确认当前没有其他待关闭的对话框。</li>
+</ul>
+<h2 id="10-版本历史">10. 版本历史</h2>
+<h3 id="100">1.0.0</h3>
+<ul>
+<li>首次发布，内置 6 个分类和 55 项服务。</li>
+<li>提供包含搜索词、分类与服务选择的搜索对话框；按 Enter 即可搜索。</li>
+<li>不支持直接 URL 搜索的服务带有标记，并直接打开其主页。</li>
+<li>界面与用户手册已翻译为 17 种语言。</li>
+</ul>
+<h2 id="11-许可证">11. 许可证</h2>
+<p>GPL v2 — 与 NVDA 采用相同许可证。</p>
+<h2 id="12-致谢">12. 致谢</h2>
+<ul>
+<li>作者：Melhym Quemel — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a></li>
+</ul>
+
+    </main>
+</body>
+</html>

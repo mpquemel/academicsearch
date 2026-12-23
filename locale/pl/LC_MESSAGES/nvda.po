@@ -1,0 +1,107 @@
+
+msgid ""
+msgstr ""
+"Project-Id-Version: academicSearch 1.0.0\n"
+"Report-Msgid-Bugs-To: mpquemel@gmail.com\n"
+"POT-Creation-Date: 2026-12-23 00:00+0000\n"
+"PO-Revision-Date: 2026-12-23 00:00+0000\n"
+"Last-Translator: Melhym Quemel <mpquemel@gmail.com>\n"
+"Language: pl\n"
+"Language-Team: pl <pl@li.org>\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && "
+"(n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: globalPlugins/academicSearch/__init__.py:25
+msgid "Academic AI"
+msgstr "Akademicka AI"
+
+#: globalPlugins/academicSearch/__init__.py:26
+msgid "Scientific bases and repositories"
+msgstr "Bazy naukowe i repozytoria"
+
+#: globalPlugins/academicSearch/__init__.py:27
+msgid "Law and legislation"
+msgstr "Prawo i legislacja"
+
+#: globalPlugins/academicSearch/__init__.py:28
+msgid "Statistics and health data"
+msgstr "Statystyka i dane zdrowotne"
+
+#: globalPlugins/academicSearch/__init__.py:29
+msgid "Advanced search and dorks"
+msgstr "Wyszukiwanie zaawansowane i dorks"
+
+#: globalPlugins/academicSearch/__init__.py:30
+msgid "Productivity tools"
+msgstr "Narzędzia produktywności"
+
+#: globalPlugins/academicSearch/__init__.py:86
+msgid "Opens the Academic Search Explorer panel."
+msgstr "Otwiera panel Academic Search Explorer."
+
+#: globalPlugins/academicSearch/__init__.py:87
+msgid "Academic Search"
+msgstr "Academic Search"
+
+#: globalPlugins/academicSearch/__init__.py:93
+msgid "Error: academic services database unavailable."
+msgstr "Błąd: baza serwisów akademickich jest niedostępna."
+
+#: globalPlugins/academicSearch/__init__.py:126
+msgid "Academic Search Explorer"
+msgstr "Academic Search Explorer"
+
+#: globalPlugins/academicSearch/__init__.py:142
+msgid "Search &term:"
+msgstr "Szukana &fraza:"
+
+#: globalPlugins/academicSearch/__init__.py:146
+msgid "&Category:"
+msgstr "&Kategoria:"
+
+#: globalPlugins/academicSearch/__init__.py:152
+msgid "&Available services and engines:"
+msgstr "&Dostępne serwisy i wyszukiwarki:"
+
+#: globalPlugins/academicSearch/__init__.py:156
+msgid "&Search"
+msgstr "&Szukaj"
+
+#: globalPlugins/academicSearch/__init__.py:158
+msgid "Cl&ose"
+msgstr "Za&mknij"
+
+#: globalPlugins/academicSearch/__init__.py:212
+msgid "Select a valid search service."
+msgstr "Wybierz prawidłowy serwis wyszukiwania."
+
+#: globalPlugins/academicSearch/__init__.py:221
+msgid "Type a search term before searching."
+msgstr "Wpisz szukaną frazę przed wyszukiwaniem."
+
+#: globalPlugins/academicSearch/__init__.py:236
+msgid "The selected service has an invalid URL."
+msgstr "Wybrany serwis ma nieprawidłowy adres URL."
+
+#: globalPlugins/academicSearch/__init__.py:187
+msgid "opens home page"
+msgstr "otwiera stronę główną"
+
+#: globalPlugins/academicSearch/__init__.py:258
+msgid "Could not open the browser."
+msgstr "Nie udało się otworzyć przeglądarki."
+
+#: globalPlugins/academicSearch/__init__.py:242
+#, python-brace-format
+msgid "Opening search for {service}"
+msgstr "Otwieranie wyszukiwania w {service}"
+
+#: globalPlugins/academicSearch/__init__.py:244
+#, python-brace-format
+msgid "Opening the home page of {service}"
+msgstr "Otwieranie strony głównej {service}"
+

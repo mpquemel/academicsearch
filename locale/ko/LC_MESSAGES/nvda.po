@@ -1,0 +1,106 @@
+
+msgid ""
+msgstr ""
+"Project-Id-Version: academicSearch 1.0.0\n"
+"Report-Msgid-Bugs-To: mpquemel@gmail.com\n"
+"POT-Creation-Date: 2026-12-23 00:00+0000\n"
+"PO-Revision-Date: 2026-12-23 00:00+0000\n"
+"Last-Translator: Melhym Quemel <mpquemel@gmail.com>\n"
+"Language: ko\n"
+"Language-Team: ko <ko@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: globalPlugins/academicSearch/__init__.py:25
+msgid "Academic AI"
+msgstr "학술 AI"
+
+#: globalPlugins/academicSearch/__init__.py:26
+msgid "Scientific bases and repositories"
+msgstr "과학 데이터베이스 및 리포지토리"
+
+#: globalPlugins/academicSearch/__init__.py:27
+msgid "Law and legislation"
+msgstr "법률 및 입법"
+
+#: globalPlugins/academicSearch/__init__.py:28
+msgid "Statistics and health data"
+msgstr "통계 및 보건 데이터"
+
+#: globalPlugins/academicSearch/__init__.py:29
+msgid "Advanced search and dorks"
+msgstr "고급 검색 및 dorks"
+
+#: globalPlugins/academicSearch/__init__.py:30
+msgid "Productivity tools"
+msgstr "생산성 도구"
+
+#: globalPlugins/academicSearch/__init__.py:86
+msgid "Opens the Academic Search Explorer panel."
+msgstr "Academic Search Explorer 패널을 엽니다."
+
+#: globalPlugins/academicSearch/__init__.py:87
+msgid "Academic Search"
+msgstr "학술 검색"
+
+#: globalPlugins/academicSearch/__init__.py:93
+msgid "Error: academic services database unavailable."
+msgstr "오류: 학술 서비스 데이터베이스를 사용할 수 없습니다."
+
+#: globalPlugins/academicSearch/__init__.py:126
+msgid "Academic Search Explorer"
+msgstr "Academic Search Explorer"
+
+#: globalPlugins/academicSearch/__init__.py:142
+msgid "Search &term:"
+msgstr "검색어(&T):"
+
+#: globalPlugins/academicSearch/__init__.py:146
+msgid "&Category:"
+msgstr "카테고리(&C):"
+
+#: globalPlugins/academicSearch/__init__.py:152
+msgid "&Available services and engines:"
+msgstr "사용 가능한 서비스 및 검색 엔진(&A):"
+
+#: globalPlugins/academicSearch/__init__.py:156
+msgid "&Search"
+msgstr "검색(&S)"
+
+#: globalPlugins/academicSearch/__init__.py:158
+msgid "Cl&ose"
+msgstr "닫기(&O)"
+
+#: globalPlugins/academicSearch/__init__.py:212
+msgid "Select a valid search service."
+msgstr "유효한 검색 서비스를 선택하세요."
+
+#: globalPlugins/academicSearch/__init__.py:221
+msgid "Type a search term before searching."
+msgstr "검색하기 전에 검색어를 입력하세요."
+
+#: globalPlugins/academicSearch/__init__.py:236
+msgid "The selected service has an invalid URL."
+msgstr "선택한 서비스의 URL이 올바르지 않습니다."
+
+#: globalPlugins/academicSearch/__init__.py:187
+msgid "opens home page"
+msgstr "홈페이지 열기"
+
+#: globalPlugins/academicSearch/__init__.py:258
+msgid "Could not open the browser."
+msgstr "브라우저를 열 수 없습니다."
+
+#: globalPlugins/academicSearch/__init__.py:242
+#, python-brace-format
+msgid "Opening search for {service}"
+msgstr "{service} 검색 여는 중"
+
+#: globalPlugins/academicSearch/__init__.py:244
+#, python-brace-format
+msgid "Opening the home page of {service}"
+msgstr "{service} 홈페이지 여는 중"
+

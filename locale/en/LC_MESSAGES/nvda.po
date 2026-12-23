@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Academic AI"
+msgstr "Academic AI"
+
+msgid "Scientific bases and repositories"
+msgstr "Scientific bases and repositories"
+
+msgid "Law and legislation"
+msgstr "Law and legislation"
+
+msgid "Statistics and health data"
+msgstr "Statistics and health data"
+
+msgid "Advanced search and dorks"
+msgstr "Advanced search and dorks"
+
+msgid "Productivity tools"
+msgstr "Productivity tools"
+
+msgid "Opens the Academic Search Explorer panel."
+msgstr "Opens the Academic Search Explorer panel."
+
+msgid "Academic Search"
+msgstr "Academic Search"
+
+msgid "Error: academic services database unavailable."
+msgstr "Error: academic services database unavailable."
+
+msgid "Academic Search Explorer"
+msgstr "Academic Search Explorer"
+
+msgid "Search &term:"
+msgstr "Search &term:"
+
+msgid "&Category:"
+msgstr "&Category:"
+
+msgid "&Available services and engines:"
+msgstr "&Available services and engines:"
+
+msgid "&Search"
+msgstr "&Search"
+
+msgid "Cl&ose"
+msgstr "Cl&ose"
+
+msgid "Select a valid search service."
+msgstr "Select a valid search service."
+
+msgid "Type a search term before searching."
+msgstr "Type a search term before searching."
+
+msgid "The selected service has an invalid URL."
+msgstr "The selected service has an invalid URL."
+
+msgid "opens home page"
+msgstr "opens home page"
+
+msgid "Could not open the browser."
+msgstr "Could not open the browser."
+
+msgid "Opening search for {service}"
+msgstr "Opening search for {service}"
+
+msgid "Opening the home page of {service}"
+msgstr "Opening the home page of {service}"
+

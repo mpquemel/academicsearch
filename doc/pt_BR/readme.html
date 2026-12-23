@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Academic Search Explorer</title>
+<style>
+body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; }
+h1, h2, h3 { color: #2c3e50; }
+code { background: #f8f8f8; padding: 2px 4px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>Academic Search Explorer</h1>
+<h2>Visão Geral</h2>
+<p>O Academic Search Explorer é um add-on para NVDA que facilita pesquisas acadêmicas, jurídicas e científicas direcionando termos de pesquisa para serviços web parametrizados no navegador padrão. Oferece um diálogo de pesquisa com 6 categorias e 55 serviços.</p>
+
+<h2>Comandos</h2>
+<ul>
+<li><strong>NVDA+Shift+P</strong> — Abre o painel do Academic Search Explorer.</li>
+</ul>
+
+<h2>Uso</h2>
+<ol>
+<li>Digite um termo de pesquisa no campo de texto (ou deixe em branco se o serviço não usa termo).</li>
+<li>Selecione uma categoria no seletor (Alt+C).</li>
+<li>Selecione um serviço na lista (Alt+S).</li>
+<li>Pressione Enter, clique em Pesquisar (Alt+P) ou dê duplo clique no serviço para abrir os resultados no navegador padrão.</li>
+<li>Para fechar sem buscar, use Esc ou o botão Fechar (Alt+F).</li>
+</ol>
+<p>Os atalhos de mnemônico dentro do diálogo são: Alt+T (termo), Alt+C (categoria), Alt+S (serviços), Alt+P (pesquisar) e Alt+F (fechar).</p>
+<p>Serviços sem busca direta por URL aparecem marcados na lista como "abre a página inicial": nesses, o termo é dispensado e a página inicial do serviço é aberta.</p>
+
+<h2>Categorias e Serviços</h2>
+<h3>Inteligência Artificial Acadêmica (10 serviços)</h3>
+<p>Perplexity AI, Consensus AI, SciSpace (SCISPACE - Temas), SciSpace (Paráfrase), ChatGPT, Google Gemini, Grok AI, Globe Engineer, Tutor AI, ChatPDF.</p>
+<h3>Bases Científicas e Repositórios (18 serviços)</h3>
+<p>Google Acadêmico, SciELO (Artigos Científicos), SciELO (Artigos de Revisão), SciELO Livros, Portal de Periódicos CAPES, Biblioteca Digital Brasileira (BDTD), Revistas USP, UniCesumar Periódicos, Open Library, Library of Congress (Congresso), DOAJ (Estudos Qualificados), Elsevier, ArXiv (Exatas e Biologia), Semantic Scholar, OpenAlex Academic, CORE Pesquisas, OpenAIRE Europe, WorldCat.</p>
+<h3>Direito e Legislação (5 serviços)</h3>
+<p>Jusbrasil / Jus IA, STF Jurisprudência, LexML Brasil, Normas Federais, JusDh (Direitos Humanos).</p>
+<h3>Dados Estatísticos e Saúde (9 serviços)</h3>
+<p>IBGE Geral, IBGE Biblioteca, IPEA Portal, PubMed, JAMA Network, BVS Saúde, BVS Economia da Saúde, CDC Wonder / VAERS, Descritores MeSH.</p>
+<h3>Busca Avançada e Dorks (7 serviços)</h3>
+<p>Google Drive Acadêmico (Dork), Google PDF Dork, FilePursuit Ebooks, Google Provas Acadêmicas, Docero (Base PDF), Internet Archive, Projeto Gutenberg.</p>
+<h3>Ferramentas de Produtividade (6 serviços)</h3>
+<p>ZeroGPT (Detector IA), Writer Detector IA, Ahrefs Humanizar Texto, OCR Imagem para Texto, Grafiati (Referenciador ABNT), Agência Brasileira do ISBN.</p>
+
+<h2>Limitações Conhecidas</h2>
+<ul>
+<li>Alguns serviços (ex: Google Gemini, Grok AI, Tutor AI, ChatPDF, CDC Wonder, ZeroGPT, Writer Detector IA, Ahrefs Humanizar Texto, OCR Imagem para Texto, Grafiati) não suportam busca direta por URL. Quando selecionados, a página inicial do serviço é aberta em vez de aplicar o termo de pesquisa; o campo de termo não é exigido.</li>
+<li>Os prompts e filtros de idioma embutidos em alguns serviços (Perplexity, SciSpace, Google Acadêmico, CORE) privilegiam português do Brasil.</li>
+</ul>
+
+<h2>Requisitos</h2>
+<ul>
+<li>NVDA 2026.1 ou superior</li>
+<li>Python 3.13 (incluído no NVDA)</li>
+</ul>
+
+<h2>Versão</h2>
+<p>1.0.0</p>
+
+<h2>Autor</h2>
+<p>Melhym Quemel</p>
+
+<h2>Licença</h2>
+<p>GPL 2.0</p>
+</body>
+</html>

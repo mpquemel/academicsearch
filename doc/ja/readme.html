@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Search Explorer — ユーザーマニュアル</title>
+    <style>
+:root { --primary: #0056b3; --text: #222; --bg: #fafafa; --code-bg: #f0f0f0; }
+* { box-sizing: border-box; }
+body { font-family: sans-serif; line-height: 1.8; max-width: 860px; margin: 0 auto; padding: 20px; background: var(--bg); color: var(--text); }
+h1 { color: var(--primary); border-bottom: 3px solid var(--primary); padding-bottom: 8px; }
+h2 { color: var(--primary); margin-top: 34px; }
+h3 { color: #333; }
+a { color: var(--primary); }
+a:focus, a:hover { text-decoration: none; outline: 2px solid var(--primary); }
+code, kbd { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+kbd { border: 1px solid #ccc; box-shadow: 0 1px 0 #ccc; }
+pre { background: var(--code-bg); padding: 12px; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; }
+ul, ol { margin: 10px 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.note { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.warning { background: #f8d7da; border-left: 4px solid #dc3545; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.tip { background: #d1e7dd; border-left: 4px solid #198754; padding: 12px; margin: 15px 0; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) { background: #f4f4f4; }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary); color: #fff; padding: 8px; text-decoration: none; }
+.skip-link:focus { top: 0; }
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 4px 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">メイン コンテンツへスキップ</a>
+
+    <header role="banner">
+        <h1>Academic Search Explorer — ユーザーマニュアル</h1>
+    </header>
+
+    <nav role="navigation" aria-label="目次">
+        <h2>目次</h2>
+        <ul>
+            <li><a href="#1-概要">1. 概要</a></li>
+            <li><a href="#2-動作要件">2. 動作要件</a></li>
+            <li><a href="#3-インストール">3. インストール</a></li>
+            <li><a href="#4-コマンドとキーボードショートカット">4. コマンドとキーボードショートカット</a></li>
+            <li><a href="#5-操作手順">5. 操作手順</a></li>
+            <li><a href="#6-カテゴリとサービス-55-サービス">6. カテゴリとサービス (55 サービス)</a></li>
+            <li><a href="#7-設定">7. 設定</a></li>
+            <li><a href="#8-プライバシー">8. プライバシー</a></li>
+            <li><a href="#9-トラブルシューティング">9. トラブルシューティング</a></li>
+            <li><a href="#10-更新履歴">10. 更新履歴</a></li>
+            <li><a href="#11-ライセンス">11. ライセンス</a></li>
+            <li><a href="#12-クレジット">12. クレジット</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" role="main">
+
+<p><strong>バージョン 1.0.0</strong> · 作成者: <strong>Melhym Quemel</strong> — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a> · <a href="https://github.com/mpquemel/academicsearch">プロジェクトページ</a></p>
+<h2 id="1-概要">1. 概要</h2>
+<p><strong>Academic Search Explorer</strong> (<code>academicsearch</code>) は、検索語を既定のブラウザー上のパラメーター対応ウェブサービスへ直接送信することで、学術・法律・科学分野の調査を効率化する NVDA アドオンです。</p>
+<p>AI アシスタント、科学データベース、法律情報源、統計・保健データ、高度な検索 (dorks)、生産性ツールを網羅した <strong>6 カテゴリ</strong>・<strong>55 サービス</strong> の検索ダイアログを備え、検索語をエンコード済みの状態で適切な検索ページを開くため、同じ語句を何度も入力し直す必要がありません。</p>
+<p>ショートカット 1 つで次の操作が行えます:</p>
+<ul>
+<li>検索ダイアログを開き、カテゴリ（例: <em>法律と法令</em>）を選択する。</li>
+<li>サービス（例: <em>STF 判例</em> や <em>Google Scholar</em>）を選び、<strong>Enter</strong> を押すと、検索語を含んだ結果ページがブラウザーで開く。</li>
+<li>URL での検索語指定に対応していないサービス（例: <em>ChatGPT</em> や <em>ZeroGPT</em>）では、検索語を入力せずにサービスのホームページを開く。</li>
+</ul>
+<h2 id="2-動作要件">2. 動作要件</h2>
+<ul>
+<li><strong>NVDA 2026.1 以降</strong> (Python 3.13、64-bit)。</li>
+<li><strong>Windows 10 以降</strong>。</li>
+<li>Windows で設定された <strong>既定のウェブブラウザー</strong>（サービスページがそこで開きます）。</li>
+<li>ブラウザーでページを読み込むための <strong>インターネット接続</strong>（アドオン自体はネットワーク通信を行いません）。</li>
+</ul>
+<h2 id="3-インストール">3. インストール</h2>
+<ol>
+<li><code>academicSearch-1.0.0.nvda-addon</code> パッケージをダウンロードします。</li>
+<li>ファイルを直接開くか、<strong>NVDA メニュー → ツール → アドオンストア → 外部ソースからインストール</strong> を選択してダウンロードしたファイルを指定します。</li>
+<li>インストール確認ダイアログで承認し、求められたら NVDA を再起動します。</li>
+<li><strong>NVDA+Shift+P</strong> を押して検索ダイアログを開きます。</li>
+</ol>
+<p>後で削除する場合: <strong>NVDA メニュー → ツール → アドオンストア → インストール済みアドオン → Academic Search Explorer → 削除</strong>。</p>
+<h2 id="4-コマンドとキーボードショートカット">4. コマンドとキーボードショートカット</h2>
+<table>
+<thead>
+<tr>
+<th>ショートカット</th>
+<th>カテゴリ</th>
+<th>動作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVDA+Shift+P</strong></td>
+<td>学術検索</td>
+<td><strong>Academic Search Explorer</strong> ダイアログを開きます。</td>
+</tr>
+</tbody>
+</table>
+<p>ダイアログ内の操作:</p>
+<table>
+<thead>
+<tr>
+<th>ショートカット</th>
+<th>コントロール</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Alt+T</strong></td>
+<td>検索語入力欄</td>
+</tr>
+<tr>
+<td><strong>Alt+C</strong></td>
+<td>カテゴリドロップダウンリスト</td>
+</tr>
+<tr>
+<td><strong>Alt+S</strong></td>
+<td>利用可能なサービス一覧</td>
+</tr>
+<tr>
+<td><strong>Alt+P</strong></td>
+<td>検索ボタン</td>
+</tr>
+<tr>
+<td><strong>Alt+O</strong></td>
+<td>閉じるボタン</td>
+</tr>
+<tr>
+<td><strong>Enter</strong></td>
+<td>検索語入力欄では検索を実行、一覧ではダブルクリック (Enter) で選択中のサービスを開く</td>
+</tr>
+<tr>
+<td><strong>Escape</strong></td>
+<td>ダイアログを閉じる</td>
+</tr>
+</tbody>
+</table>
+<p>グローバルジェスチャーは <strong>NVDA メニュー → 設定 → 入力ジェスチャー → 学術検索</strong> から変更できます。</p>
+<h2 id="5-操作手順">5. 操作手順</h2>
+<ol>
+<li><strong>NVDA+Shift+P</strong> を押します。検索語入力欄にフォーカスが合った状態でダイアログが開きます。</li>
+<li>検索語を入力します（例: <code>responsabilidade civil inteligência artificial</code>）。</li>
+<li><strong>Alt+C</strong> を押し、カテゴリを選択します（例: <em>法律と法令</em>）。</li>
+<li><strong>Alt+S</strong> を押し、矢印キーでサービスへ移動します（例: <em>STF 判例</em>）。</li>
+<li><strong>Enter</strong>（または <strong>Alt+P</strong>）を押します。検索語がエンコードされた結果ページがブラウザーで開きます。</li>
+</ol>
+<blockquote>
+<p><strong>ヒント:</strong> サービス一覧を移動すると、NVDA が各サービスの名前を読み上げます。URL での検索語指定に対応していないサービスには <strong>「ホームページを開く」</strong> と表示されます。これらのサービスでは検索語を入力する必要はなく、サービスのホームページが開きます。</p>
+</blockquote>
+<blockquote>
+<p><strong>注記:</strong> Enter を押すとダイアログが閉じ、NVDA が開こうとしているサービスを読み上げます（例: <code>STF 判例の検索を開いています</code>）。</p>
+</blockquote>
+<h3 id="51-例-3-つのデータベースで法律の論点を検索する">5.1 例: 3 つのデータベースで法律の論点を検索する</h3>
+<ol>
+<li><strong>NVDA+Shift+P</strong> → <code>dano moral arbitramento</code> を入力 → カテゴリ <em>法律と法令</em> → サービス <em>STF 判例</em> → <strong>Enter</strong>。</li>
+<li>もう一度 <strong>NVDA+Shift+P</strong> を押す → 検索語は残っていますか？ 入力し直す → カテゴリ <em>科学データベースとリポジトリ</em> → サービス <em>SciELO (学術論文)</em> → <strong>Enter</strong>。</li>
+<li><em>Google Scholar</em> でも同様に繰り返します。</li>
+</ol>
+<blockquote>
+<p><strong>ヒント:</strong> 検索語が必要なサービスで入力欄が空のまま検索を実行すると、アドオンは <code>検索する前に検索語を入力してください。</code> と読み上げ、ページは開きません。</p>
+</blockquote>
+<h3 id="52-直接検索に対応していないサービス">5.2 直接検索に対応していないサービス</h3>
+<p>55 サービスのうち 10 サービスは URL での検索語指定に対応していません。一覧では <strong>「ホームページを開く」</strong> と表示され、サービスのページを直接開きます（検索語の入力は不要です）:</p>
+<ul>
+<li>Google Gemini、Grok AI、Tutor AI、ChatPDF</li>
+<li>CDC Wonder / VAERS</li>
+<li>ZeroGPT (AI 検出器)、Writer AI 検出器、Ahrefs AI ヒューマナイザー、OCR 画像テキスト変換、Grafiati (ABNT 参考文献作成)</li>
+</ul>
+<h2 id="6-カテゴリとサービス-55-サービス">6. カテゴリとサービス (55 サービス)</h2>
+<h3 id="学術-ai-10-サービス">学術 AI (10 サービス)</h3>
+<p>Perplexity AI、Consensus AI、SciSpace (トピック)、SciSpace (言い換え)、ChatGPT、Google Gemini、Grok AI、Globe Engineer、Tutor AI、ChatPDF。</p>
+<h3 id="科学データベースとリポジトリ-18-サービス">科学データベースとリポジトリ (18 サービス)</h3>
+<p>Google Scholar、SciELO (学術論文)、SciELO (レビュー論文)、SciELO Books、CAPES 学術誌ポータル、ブラジルデジタル図書館 (BDTD)、USP 学術誌、UniCesumar 学術誌、Open Library、Library of Congress、DOAJ、Elsevier、ArXiv、Semantic Scholar、OpenAlex Academic、CORE Research、OpenAIRE Europe、WorldCat。</p>
+<h3 id="法律と法令-5-サービス">法律と法令 (5 サービス)</h3>
+<p>Jusbrasil / Jus IA、STF 判例、LexML ブラジル、連邦規範、JusDh (人権)。</p>
+<h3 id="統計と保健データ-9-サービス">統計と保健データ (9 サービス)</h3>
+<p>IBGE 総合、IBGE 図書館、IPEA ポータル、PubMed、JAMA Network、BVS 保健、BVS 医療経済学、CDC Wonder / VAERS、MeSH ディスクリプタ。</p>
+<h3 id="高度な検索と-dork-7-サービス">高度な検索と Dork (7 サービス)</h3>
+<p>Google Drive 学術 Dork、Google PDF Dork、FilePursuit 電子書籍、Google 学術試験、Docero (PDF データベース)、Internet Archive、Project Gutenberg。</p>
+<h3 id="生産性ツール-6-サービス">生産性ツール (6 サービス)</h3>
+<p>ZeroGPT (AI 検出器)、Writer AI 検出器、Ahrefs AI ヒューマナイザー、OCR 画像テキスト変換、Grafiati (ABNT 参考文献作成)、ブラジル ISBN 機関。</p>
+<h2 id="7-設定">7. 設定</h2>
+<p>設定パネルはありません。アドオンは内蔵カタログを使用して動作します。グローバルショートカットは <strong>NVDA メニュー → 設定 → 入力ジェスチャー → 学術検索</strong> から変更できます。カテゴリとサービスは使用中の NVDA の言語で表示されます（カタログは 17 言語に翻訳されています）。</p>
+<h2 id="8-プライバシー">8. プライバシー</h2>
+<p>このアドオン自体は <strong>一切ネットワーク通信を行いません</strong>。入力された検索語を読み取り、選択したサービスの URL を組み立てて既定のブラウザーに渡すだけです。その後の通信はブラウザーとサービスページの間で行われ、ブラウザー上で直接検索を入力した場合とまったく同じです。</p>
+<h2 id="9-トラブルシューティング">9. トラブルシューティング</h2>
+<ul>
+<li><strong>「エラー: 学術サービスデータベースを利用できません。」</strong> — 内蔵カタログファイルが見つからないか破損しています。アドオンを再インストールしてください。</li>
+<li><strong>「有効な検索サービスを選択してください。」</strong> — 一覧でサービスが選択されていません。矢印キーで選択してもう一度お試しください。</li>
+<li><strong>「検索する前に検索語を入力してください。」</strong> — このサービスには検索語が必要です。検索語を入力するか、「ホームページを開く」と表示されているサービスを選択してください。</li>
+<li><strong>「選択されたサービスの URL が無効です。」</strong> — カタログ項目が破損しています。アドオンを再インストールしてください。</li>
+<li><strong>「ブラウザーを開けませんでした。」</strong> — Windows で既定のブラウザーが設定されていないか、ブラウザーの起動に失敗しました。既定のブラウザーを設定してもう一度お試しください。</li>
+<li><strong>ダイアログが開かない</strong> — アドオンが有効になっていること、および閉じるのを待っている別のダイアログが開いていないことを確認してください。</li>
+</ul>
+<h2 id="10-更新履歴">10. 更新履歴</h2>
+<h3 id="100">1.0.0</h3>
+<ul>
+<li>6 カテゴリ・55 サービスを搭載した初期リリース。</li>
+<li>検索語、カテゴリ、サービスを選択でき、Enter で検索を実行する検索ダイアログ。</li>
+<li>URL での直接検索に対応していないサービスを明示し、ホームページを開く機能。</li>
+<li>インターフェースとマニュアルを 17 言語に翻訳。</li>
+</ul>
+<h2 id="11-ライセンス">11. ライセンス</h2>
+<p>GPL v2 — NVDA と同じライセンスです。</p>
+<h2 id="12-クレジット">12. クレジット</h2>
+<ul>
+<li>作成者: Melhym Quemel — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a></li>
+</ul>
+
+    </main>
+</body>
+</html>

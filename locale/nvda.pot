@@ -1,0 +1,97 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: academicSearch 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: globalPlugins/academicSearch/__init__.py:25
+msgid "Academic AI"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:26
+msgid "Scientific bases and repositories"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:27
+msgid "Law and legislation"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:28
+msgid "Statistics and health data"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:29
+msgid "Advanced search and dorks"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:30
+msgid "Productivity tools"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:86
+msgid "Opens the Academic Search Explorer panel."
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:87
+msgid "Academic Search"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:93
+msgid "Error: academic services database unavailable."
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:126
+msgid "Academic Search Explorer"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:142
+msgid "Search &term:"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:146
+msgid "&Category:"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:152
+msgid "&Available services and engines:"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:156
+msgid "&Search"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:158
+msgid "Cl&ose"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:212
+msgid "Select a valid search service."
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:221
+msgid "Type a search term before searching."
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:236
+msgid "The selected service has an invalid URL."
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:187
+msgid "opens home page"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:258
+msgid "Could not open the browser."
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:242
+#, python-brace-format
+msgid "Opening search for {service}"
+msgstr ""
+
+#: globalPlugins/academicSearch/__init__.py:244
+#, python-brace-format
+msgid "Opening the home page of {service}"
+msgstr ""
+

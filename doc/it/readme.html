@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Search Explorer — Manuale utente</title>
+    <style>
+:root { --primary: #0056b3; --text: #222; --bg: #fafafa; --code-bg: #f0f0f0; }
+* { box-sizing: border-box; }
+body { font-family: sans-serif; line-height: 1.8; max-width: 860px; margin: 0 auto; padding: 20px; background: var(--bg); color: var(--text); }
+h1 { color: var(--primary); border-bottom: 3px solid var(--primary); padding-bottom: 8px; }
+h2 { color: var(--primary); margin-top: 34px; }
+h3 { color: #333; }
+a { color: var(--primary); }
+a:focus, a:hover { text-decoration: none; outline: 2px solid var(--primary); }
+code, kbd { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+kbd { border: 1px solid #ccc; box-shadow: 0 1px 0 #ccc; }
+pre { background: var(--code-bg); padding: 12px; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; }
+ul, ol { margin: 10px 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.note { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.warning { background: #f8d7da; border-left: 4px solid #dc3545; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.tip { background: #d1e7dd; border-left: 4px solid #198754; padding: 12px; margin: 15px 0; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) { background: #f4f4f4; }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary); color: #fff; padding: 8px; text-decoration: none; }
+.skip-link:focus { top: 0; }
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 4px 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Vai al contenuto principale</a>
+
+    <header role="banner">
+        <h1>Academic Search Explorer — Manuale utente</h1>
+    </header>
+
+    <nav role="navigation" aria-label="Indice del manuale">
+        <h2>Indice</h2>
+        <ul>
+            <li><a href="#1-descrizione">1. Descrizione</a></li>
+            <li><a href="#2-requisiti">2. Requisiti</a></li>
+            <li><a href="#3-installazione">3. Installazione</a></li>
+            <li><a href="#4-comandi-e-scorciatoie-da-tastiera">4. Comandi e scorciatoie da tastiera</a></li>
+            <li><a href="#5-uso-passo-dopo-passo">5. Uso passo dopo passo</a></li>
+            <li><a href="#6-categorie-e-servizi-55-servizi">6. Categorie e servizi (55 servizi)</a></li>
+            <li><a href="#7-configurazione">7. Configurazione</a></li>
+            <li><a href="#8-privacy">8. Privacy</a></li>
+            <li><a href="#9-risoluzione-dei-problemi">9. Risoluzione dei problemi</a></li>
+            <li><a href="#10-cronologia-delle-versioni">10. Cronologia delle versioni</a></li>
+            <li><a href="#11-licenza">11. Licenza</a></li>
+            <li><a href="#12-crediti">12. Crediti</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" role="main">
+
+<p><strong>Versione 1.0.0</strong> · Autore: <strong>Melhym Quemel</strong> — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a> · <a href="https://github.com/mpquemel/academicsearch">Pagina del progetto</a></p>
+<h2 id="1-descrizione">1. Descrizione</h2>
+<p><strong>Academic Search Explorer</strong> (<code>academicsearch</code>) è un componente aggiuntivo per NVDA che velocizza la ricerca accademica, giuridica e scientifica inviando un termine di ricerca direttamente a servizi web parametrizzati nel browser predefinito.</p>
+<p>Offre una finestra di dialogo di ricerca con <strong>6 categorie</strong> e <strong>55 servizi</strong> — assistenti di IA, banche dati scientifiche, fonti giuridiche, statistiche e dati sanitari, ricerca avanzata (dork) e strumenti di produttività — e apre la pagina di ricerca corretta con il termine già codificato, così non devi mai ridigitarlo.</p>
+<p>Con una sola scorciatoia puoi:</p>
+<ul>
+<li>Aprire la finestra di dialogo di ricerca e scegliere una categoria (per esempio <em>Diritto e legislazione</em>).</li>
+<li>Scegliere un servizio (per esempio <em>Giurisprudenza STF</em> o <em>Google Scholar</em>) e premere <strong>Enter</strong> — il browser apre la pagina dei risultati con il tuo termine.</li>
+<li>Per i servizi che non accettano un termine nell'URL (per esempio <em>ChatGPT</em> o <em>ZeroGPT</em>), aprire la pagina iniziale del servizio senza che il campo del termine sia obbligatorio.</li>
+</ul>
+<h2 id="2-requisiti">2. Requisiti</h2>
+<ul>
+<li><strong>NVDA 2026.1 o successivo</strong> (Python 3.13, 64-bit).</li>
+<li><strong>Windows 10 o successivo</strong>.</li>
+<li>Un <strong>browser web predefinito</strong> impostato in Windows (la pagina del servizio si apre lì).</li>
+<li><strong>Connessione a Internet</strong> per caricare la pagina nel browser (il componente aggiuntivo in sé non effettua alcuna richiesta di rete).</li>
+</ul>
+<h2 id="3-installazione">3. Installazione</h2>
+<ol>
+<li>Scarica il pacchetto <code>academicSearch-1.0.0.nvda-addon</code>.</li>
+<li>Apri direttamente il file oppure vai in <strong>Menu NVDA → Strumenti → Store dei componenti aggiuntivi → Installa da fonte esterna</strong> e seleziona il file scaricato.</li>
+<li>Conferma la richiesta di installazione e riavvia NVDA quando richiesto.</li>
+<li>Premi <strong>NVDA+Shift+P</strong> per aprire la finestra di dialogo di ricerca.</li>
+</ol>
+<p>Per rimuoverlo in seguito: <strong>Menu NVDA → Strumenti → Store dei componenti aggiuntivi → Componenti aggiuntivi installati → Academic Search Explorer → Rimuovi</strong>.</p>
+<h2 id="4-comandi-e-scorciatoie-da-tastiera">4. Comandi e scorciatoie da tastiera</h2>
+<table>
+<thead>
+<tr>
+<th>Scorciatoia</th>
+<th>Categoria</th>
+<th>Azione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVDA+Shift+P</strong></td>
+<td>Ricerca accademica</td>
+<td>Apre la finestra di dialogo <strong>Academic Search Explorer</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>All'interno della finestra di dialogo:</p>
+<table>
+<thead>
+<tr>
+<th>Scorciatoia</th>
+<th>Controllo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Alt+T</strong></td>
+<td>Campo del termine di ricerca</td>
+</tr>
+<tr>
+<td><strong>Alt+C</strong></td>
+<td>Elenco a discesa delle categorie</td>
+</tr>
+<tr>
+<td><strong>Alt+S</strong></td>
+<td>Elenco dei servizi disponibili</td>
+</tr>
+<tr>
+<td><strong>Alt+P</strong></td>
+<td>Pulsante Cerca</td>
+</tr>
+<tr>
+<td><strong>Alt+O</strong></td>
+<td>Pulsante Chiudi</td>
+</tr>
+<tr>
+<td><strong>Enter</strong></td>
+<td>Nel campo del termine, avvia la ricerca; nell'elenco, il doppio clic (Enter) apre il servizio selezionato</td>
+</tr>
+<tr>
+<td><strong>Escape</strong></td>
+<td>Chiude la finestra di dialogo</td>
+</tr>
+</tbody>
+</table>
+<p>Puoi modificare il gesto globale in <strong>Menu NVDA → Preferenze → Gesti di immissione → Ricerca accademica</strong>.</p>
+<h2 id="5-uso-passo-dopo-passo">5. Uso passo dopo passo</h2>
+<ol>
+<li>Premi <strong>NVDA+Shift+P</strong>. La finestra di dialogo si apre con il focus nel campo del termine di ricerca.</li>
+<li>Digita il termine, per esempio <code>responsabilidade civil inteligência artificial</code>.</li>
+<li>Premi <strong>Alt+C</strong> e scegli una categoria, per esempio <em>Diritto e legislazione</em>.</li>
+<li>Premi <strong>Alt+S</strong> e spostati con i tasti freccia fino al servizio, per esempio <em>Giurisprudenza STF</em>.</li>
+<li>Premi <strong>Enter</strong> (oppure <strong>Alt+P</strong>). Il browser apre la pagina dei risultati con il termine già codificato.</li>
+</ol>
+<blockquote>
+<p><strong>Suggerimento.</strong> Mentre ti sposti nell'elenco dei servizi, NVDA legge il nome di ciascun servizio. I servizi che non accettano un termine di ricerca nell'URL sono contrassegnati da <strong>&quot;apre la pagina iniziale&quot;</strong>; per questi non è necessario digitare un termine — viene aperta la pagina iniziale del servizio.</p>
+</blockquote>
+<blockquote>
+<p><strong>Nota.</strong> Dopo aver premuto Enter, la finestra di dialogo si chiude e NVDA annuncia quale servizio sta aprendo, per esempio <code>Apertura della ricerca per Giurisprudenza STF</code>.</p>
+</blockquote>
+<h3 id="51-esempio-ricerca-di-una-tesi-giuridica-in-tre-banche-dati">5.1 Esempio: ricerca di una tesi giuridica in tre banche dati</h3>
+<ol>
+<li><strong>NVDA+Shift+P</strong> → digita <code>dano moral arbitramento</code> → categoria <em>Diritto e legislazione</em> → servizio <em>Giurisprudenza STF</em> → <strong>Enter</strong>.</li>
+<li>Premi di nuovo <strong>NVDA+Shift+P</strong> → il termine è ancora lì? Ridigitalo → categoria <em>Banche dati scientifiche e archivi</em> → servizio <em>SciELO (Articoli scientifici)</em> → <strong>Enter</strong>.</li>
+<li>Ripeti l'operazione per <em>Google Scholar</em>.</li>
+</ol>
+<blockquote>
+<p><strong>Suggerimento.</strong> Se avvii una ricerca con il campo del termine vuoto su un servizio che richiede un termine, il componente aggiuntivo pronuncia <code>Digita un termine di ricerca prima di cercare.</code> e non apre nulla.</p>
+</blockquote>
+<h3 id="52-servizi-senza-ricerca-diretta">5.2 Servizi senza ricerca diretta</h3>
+<p>10 dei 55 servizi non accettano un termine di ricerca nell'URL: sono elencati come <strong>&quot;apre la pagina iniziale&quot;</strong> e aprono direttamente la pagina del servizio (il campo del termine non è obbligatorio):</p>
+<ul>
+<li>Google Gemini, Grok AI, Tutor AI, ChatPDF</li>
+<li>CDC Wonder / VAERS</li>
+<li>ZeroGPT (Rilevatore IA), Writer Rilevatore IA, Ahrefs AI Humanizer, OCR Da immagine a testo, Grafiati (Riferimenti ABNT)</li>
+</ul>
+<h2 id="6-categorie-e-servizi-55-servizi">6. Categorie e servizi (55 servizi)</h2>
+<h3 id="ia-accademica-10-servizi">IA accademica (10 servizi)</h3>
+<p>Perplexity AI, Consensus AI, SciSpace (Argomenti), SciSpace (Parafrasi), ChatGPT, Google Gemini, Grok AI, Globe Engineer, Tutor AI, ChatPDF.</p>
+<h3 id="banche-dati-scientifiche-e-archivi-18-servizi">Banche dati scientifiche e archivi (18 servizi)</h3>
+<p>Google Scholar, SciELO (Articoli scientifici), SciELO (Articoli di revisione), SciELO Libri, Portale dei periodici CAPES, Biblioteca digitale brasiliana (BDTD), Riviste USP, Periodici UniCesumar, Open Library, Library of Congress, DOAJ, Elsevier, ArXiv, Semantic Scholar, OpenAlex Academic, CORE Research, OpenAIRE Europe, WorldCat.</p>
+<h3 id="diritto-e-legislazione-5-servizi">Diritto e legislazione (5 servizi)</h3>
+<p>Jusbrasil / Jus IA, Giurisprudenza STF, LexML Brasile, Norme federali, JusDh (Diritti umani).</p>
+<h3 id="statistiche-e-dati-sanitari-9-servizi">Statistiche e dati sanitari (9 servizi)</h3>
+<p>IBGE Generale, Biblioteca IBGE, Portale IPEA, PubMed, JAMA Network, BVS Salute, BVS Economia sanitaria, CDC Wonder / VAERS, Descrittori MeSH.</p>
+<h3 id="ricerca-avanzata-e-dork-7-servizi">Ricerca avanzata e dork (7 servizi)</h3>
+<p>Google Drive Dork accademico, Google PDF Dork, FilePursuit Ebook, Google Esami accademici, Docero (Archivio PDF), Internet Archive, Project Gutenberg.</p>
+<h3 id="strumenti-di-produttività-6-servizi">Strumenti di produttività (6 servizi)</h3>
+<p>ZeroGPT (Rilevatore IA), Writer Rilevatore IA, Ahrefs AI Humanizer, OCR Da immagine a testo, Grafiati (Riferimenti ABNT), Agenzia brasiliana dell'ISBN.</p>
+<h2 id="7-configurazione">7. Configurazione</h2>
+<p>Non è presente alcun pannello delle impostazioni: il componente aggiuntivo funziona con il catalogo integrato. La scorciatoia globale può essere modificata in <strong>Menu NVDA → Preferenze → Gesti di immissione → Ricerca accademica</strong>. Le categorie e i servizi vengono mostrati nella lingua del tuo NVDA (il catalogo include traduzioni in 17 lingue).</p>
+<h2 id="8-privacy">8. Privacy</h2>
+<p>Il componente aggiuntivo <strong>non effettua alcuna richiesta di rete</strong>. Legge il termine digitato, costruisce l'URL del servizio selezionato e lo passa al browser predefinito. Tutto ciò che avviene successivamente riguarda esclusivamente il browser e la pagina del servizio, esattamente come se avessi digitato la ricerca direttamente lì.</p>
+<h2 id="9-risoluzione-dei-problemi">9. Risoluzione dei problemi</h2>
+<ul>
+<li><strong>&quot;Errore: database dei servizi accademici non disponibile.&quot;</strong> — il file del catalogo integrato è mancante o non valido; reinstalla il componente aggiuntivo.</li>
+<li><strong>&quot;Seleziona un servizio di ricerca valido.&quot;</strong> — nessun servizio è selezionato nell'elenco; spostati con i tasti freccia e riprova.</li>
+<li><strong>&quot;Digita un termine di ricerca prima di cercare.&quot;</strong> — il servizio richiede un termine; digitalo oppure scegli un servizio contrassegnato da &quot;apre la pagina iniziale&quot;.</li>
+<li><strong>&quot;Il servizio selezionato ha un URL non valido.&quot;</strong> — la voce nel catalogo è danneggiata; reinstalla il componente aggiuntivo.</li>
+<li><strong>&quot;Impossibile aprire il browser.&quot;</strong> — Windows non ha un browser predefinito configurato oppure il browser ha riscontrato un errore; imposta un browser predefinito e riprova.</li>
+<li><strong>La finestra di dialogo non si apre</strong> — verifica che il componente aggiuntivo sia abilitato e che non vi sia un'altra finestra di dialogo in attesa di essere chiusa.</li>
+</ul>
+<h2 id="10-cronologia-delle-versioni">10. Cronologia delle versioni</h2>
+<h3 id="100">1.0.0</h3>
+<ul>
+<li>Versione iniziale con 6 categorie e 55 servizi.</li>
+<li>Finestra di dialogo di ricerca con selezione di termine, categoria e servizio; Enter per avviare la ricerca.</li>
+<li>I servizi senza ricerca diretta tramite URL sono contrassegnati e aprono la pagina iniziale.</li>
+<li>Interfaccia e manuale tradotti in 17 lingue.</li>
+</ul>
+<h2 id="11-licenza">11. Licenza</h2>
+<p>GPL v2 — la stessa licenza di NVDA.</p>
+<h2 id="12-crediti">12. Crediti</h2>
+<ul>
+<li>Autore: Melhym Quemel — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a></li>
+</ul>
+
+    </main>
+</body>
+</html>

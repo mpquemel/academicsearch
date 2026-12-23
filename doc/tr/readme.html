@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Search Explorer — Kullanıcı Kılavuzu</title>
+    <style>
+:root { --primary: #0056b3; --text: #222; --bg: #fafafa; --code-bg: #f0f0f0; }
+* { box-sizing: border-box; }
+body { font-family: sans-serif; line-height: 1.8; max-width: 860px; margin: 0 auto; padding: 20px; background: var(--bg); color: var(--text); }
+h1 { color: var(--primary); border-bottom: 3px solid var(--primary); padding-bottom: 8px; }
+h2 { color: var(--primary); margin-top: 34px; }
+h3 { color: #333; }
+a { color: var(--primary); }
+a:focus, a:hover { text-decoration: none; outline: 2px solid var(--primary); }
+code, kbd { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+kbd { border: 1px solid #ccc; box-shadow: 0 1px 0 #ccc; }
+pre { background: var(--code-bg); padding: 12px; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; }
+ul, ol { margin: 10px 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.note { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.warning { background: #f8d7da; border-left: 4px solid #dc3545; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.tip { background: #d1e7dd; border-left: 4px solid #198754; padding: 12px; margin: 15px 0; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) { background: #f4f4f4; }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary); color: #fff; padding: 8px; text-decoration: none; }
+.skip-link:focus { top: 0; }
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 4px 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+    <header role="banner">
+        <h1>Academic Search Explorer — Kullanıcı Kılavuzu</h1>
+    </header>
+
+    <nav role="navigation" aria-label="İçindekiler">
+        <h2>İçindekiler</h2>
+        <ul>
+            <li><a href="#1-açıklama">1. Açıklama</a></li>
+            <li><a href="#2-gereksinimler">2. Gereksinimler</a></li>
+            <li><a href="#3-kurulum">3. Kurulum</a></li>
+            <li><a href="#4-komutlar-ve-klavye-kısayolları">4. Komutlar ve Klavye Kısayolları</a></li>
+            <li><a href="#5-adım-adım-kullanım">5. Adım adım kullanım</a></li>
+            <li><a href="#6-kategoriler-ve-servisler-55-servis">6. Kategoriler ve Servisler (55 servis)</a></li>
+            <li><a href="#7-yapılandırma">7. Yapılandırma</a></li>
+            <li><a href="#8-gizlilik">8. Gizlilik</a></li>
+            <li><a href="#9-sorun-giderme">9. Sorun Giderme</a></li>
+            <li><a href="#10-sürüm-geçmişi">10. Sürüm Geçmişi</a></li>
+            <li><a href="#11-lisans">11. Lisans</a></li>
+            <li><a href="#12-katkıda-bulunanlar">12. Katkıda Bulunanlar</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" role="main">
+
+<p><strong>Sürüm 1.0.0</strong> · Yazar: <strong>Melhym Quemel</strong> — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a> · <a href="https://github.com/mpquemel/academicsearch">Proje sayfası</a></p>
+<h2 id="1-açıklama">1. Açıklama</h2>
+<p><strong>Academic Search Explorer</strong> (<code>academicsearch</code>), bir arama terimini doğrudan varsayılan web tarayıcınızdaki parametreli web servislerine göndererek akademik, hukuki ve bilimsel araştırmaları hızlandıran bir NVDA eklentisidir.</p>
+<p><strong>6 kategori</strong> ve <strong>55 servis</strong> içeren bir arama iletişim kutusu sunar — yapay zeka asistanları, bilimsel veri tabanları, hukuk kaynakları, istatistik ve sağlık verileri, gelişmiş arama (dorks) ve üretkenlik araçları — ve terimi önceden kodlanmış olarak doğru arama sayfasında açar; böylece aynı terimi tekrar yazmanıza gerek kalmaz.</p>
+<p>Tek bir kısayolla şunları yapabilirsiniz:</p>
+<ul>
+<li>Arama iletişim kutusunu açıp bir kategori seçin (örneğin <em>Hukuk ve Mevzuat</em>).</li>
+<li>Bir servis seçin (örneğin <em>STF İçtihatları</em> veya <em>Google Akademik</em>) ve <strong>Enter</strong> tuşuna basın — tarayıcı, teriminizle birlikte sonuç sayfasını açar.</li>
+<li>URL içinde arama terimi kabul etmeyen servislerde (örneğin <em>ChatGPT</em> veya <em>ZeroGPT</em>), terim alanı zorunlu olmadan servisin ana sayfasını açın.</li>
+</ul>
+<h2 id="2-gereksinimler">2. Gereksinimler</h2>
+<ul>
+<li><strong>NVDA 2026.1 veya üzeri</strong> (Python 3.13, 64-bit).</li>
+<li><strong>Windows 10 veya üzeri</strong>.</li>
+<li>Windows'ta tanımlı bir <strong>varsayılan web tarayıcısı</strong> (servis sayfası bu tarayıcıda açılır).</li>
+<li>Sayfanın tarayıcıda yüklenmesi için <strong>internet bağlantısı</strong> (eklentinin kendisi hiçbir ağ isteği yapmaz).</li>
+</ul>
+<h2 id="3-kurulum">3. Kurulum</h2>
+<ol>
+<li><code>academicSearch-1.0.0.nvda-addon</code> paketini indirin.</li>
+<li>Dosyayı doğrudan açın veya <strong>NVDA menüsü → Araçlar → Eklenti Mağazası → Harici kaynaktan yükle</strong> yolunu izleyin ve indirdiğiniz dosyayı seçin.</li>
+<li>Kurulum onay penceresini onaylayın ve istendiğinde NVDA'yı yeniden başlatın.</li>
+<li>Arama iletişim kutusunu açmak için <strong>NVDA+Shift+P</strong> tuşlarına basın.</li>
+</ol>
+<p>Daha sonra kaldırmak için: <strong>NVDA menüsü → Araçlar → Eklenti Mağazası → Yüklü eklentiler → Academic Search Explorer → Kaldır</strong>.</p>
+<h2 id="4-komutlar-ve-klavye-kısayolları">4. Komutlar ve Klavye Kısayolları</h2>
+<table>
+<thead>
+<tr>
+<th>Kısayol</th>
+<th>Kategori</th>
+<th>Eylem</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVDA+Shift+P</strong></td>
+<td>Akademik Arama</td>
+<td><strong>Academic Search Explorer</strong> iletişim kutusunu açar.</td>
+</tr>
+</tbody>
+</table>
+<p>İletişim kutusu içinde:</p>
+<table>
+<thead>
+<tr>
+<th>Kısayol</th>
+<th>Denetim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Alt+T</strong></td>
+<td>Arama terimi alanı</td>
+</tr>
+<tr>
+<td><strong>Alt+C</strong></td>
+<td>Kategori açılır listesi</td>
+</tr>
+<tr>
+<td><strong>Alt+S</strong></td>
+<td>Kullanılabilir servisler listesi</td>
+</tr>
+<tr>
+<td><strong>Alt+P</strong></td>
+<td>Ara düğmesi</td>
+</tr>
+<tr>
+<td><strong>Alt+O</strong></td>
+<td>Kapat düğmesi</td>
+</tr>
+<tr>
+<td><strong>Enter</strong></td>
+<td>Terim alanında aramayı başlatır; listede çift tıklama (Enter) seçili servisi açar</td>
+</tr>
+<tr>
+<td><strong>Escape</strong></td>
+<td>İletişim kutusunu kapatır</td>
+</tr>
+</tbody>
+</table>
+<p>Genel girdi hareketini <strong>NVDA menüsü → Tercihler → Girdi Hareketleri → Akademik Arama</strong> bölümünden değiştirebilirsiniz.</p>
+<h2 id="5-adım-adım-kullanım">5. Adım adım kullanım</h2>
+<ol>
+<li><strong>NVDA+Shift+P</strong> tuşlarına basın. İletişim kutusu, odak arama terimi alanında olacak şekilde açılır.</li>
+<li>Arama terimini yazın, örneğin <code>responsabilidade civil inteligência artificial</code>.</li>
+<li><strong>Alt+C</strong> tuşlarına basın ve bir kategori seçin, örneğin <em>Hukuk ve Mevzuat</em>.</li>
+<li><strong>Alt+S</strong> tuşlarına basın ve ok tuşlarıyla servise gidin, örneğin <em>STF İçtihatları</em>.</li>
+<li><strong>Enter</strong> (veya <strong>Alt+P</strong>) tuşuna basın. Tarayıcı, terim önceden kodlanmış olarak sonuç sayfasını açar.</li>
+</ol>
+<blockquote>
+<p><strong>İpucu.</strong> Servisler listesinde gezinirken NVDA her servisin adını okur. URL içinde arama terimi kabul etmeyen servisler <strong>&quot;ana sayfayı açar&quot;</strong> olarak işaretlenir; bunlar için bir terim yazmanız gerekmez — servisin ana sayfası açılır.</p>
+</blockquote>
+<blockquote>
+<p><strong>Not.</strong> Enter tuşuna bastıktan sonra iletişim kutusu kapanır ve NVDA hangi servisin açıldığını duyurur; örneğin <code>STF İçtihatları için arama açılıyor</code>.</p>
+</blockquote>
+<h3 id="51-örnek-bir-hukuki-tezi-üç-veri-tabanında-arama">5.1 Örnek: bir hukuki tezi üç veri tabanında arama</h3>
+<ol>
+<li><strong>NVDA+Shift+P</strong> → <code>dano moral arbitramento</code> yazın → <em>Hukuk ve Mevzuat</em> kategorisi → <em>STF İçtihatları</em> servisi → <strong>Enter</strong>.</li>
+<li>Tekrar <strong>NVDA+Shift+P</strong> tuşlarına basın → terim hâlâ orada mı? Yeniden yazın → <em>Bilimsel Veri Tabanları ve Depolar</em> kategorisi → <em>SciELO (Bilimsel Makaleler)</em> servisi → <strong>Enter</strong>.</li>
+<li><em>Google Akademik</em> için tekrarlayın.</li>
+</ol>
+<blockquote>
+<p><strong>İpucu.</strong> Terim gerektiren bir serviste boş terimle arama başlatırsanız eklenti <code>Aramadan önce bir arama terimi yazın.</code> der ve hiçbir sayfa açmaz.</p>
+</blockquote>
+<h3 id="52-doğrudan-arama-desteklemeyen-servisler">5.2 Doğrudan arama desteklemeyen servisler</h3>
+<p>55 servisten 10 tanesi URL içinde arama terimi kabul etmez: bunlar <strong>&quot;ana sayfayı açar&quot;</strong> şeklinde listelenir ve doğrudan servis sayfasını açar (terim alanı zorunlu değildir):</p>
+<ul>
+<li>Google Gemini, Grok AI, Tutor AI, ChatPDF</li>
+<li>CDC Wonder / VAERS</li>
+<li>ZeroGPT (Yapay Zeka Dedektörü), Writer Yapay Zeka Dedektörü, Ahrefs Yapay Zeka İnsancıllaştırıcı, OCR Görüntüden Metne, Grafiati (ABNT Kaynakça Oluşturucu)</li>
+</ul>
+<h2 id="6-kategoriler-ve-servisler-55-servis">6. Kategoriler ve Servisler (55 servis)</h2>
+<h3 id="akademik-yapay-zeka-10-servis">Akademik Yapay Zeka (10 servis)</h3>
+<p>Perplexity AI, Consensus AI, SciSpace (Konular), SciSpace (Yeniden İfade Etme), ChatGPT, Google Gemini, Grok AI, Globe Engineer, Tutor AI, ChatPDF.</p>
+<h3 id="bilimsel-veri-tabanları-ve-depolar-18-servis">Bilimsel Veri Tabanları ve Depolar (18 servis)</h3>
+<p>Google Akademik, SciELO (Bilimsel Makaleler), SciELO (Derleme Makaleler), SciELO Kitaplar, CAPES Dergiler Portalı, Brezilya Dijital Kütüphanesi (BDTD), USP Dergileri, UniCesumar Dergileri, Open Library, Library of Congress, DOAJ, Elsevier, ArXiv, Semantic Scholar, OpenAlex Academic, CORE Research, OpenAIRE Europe, WorldCat.</p>
+<h3 id="hukuk-ve-mevzuat-5-servis">Hukuk ve Mevzuat (5 servis)</h3>
+<p>Jusbrasil / Jus IA, STF İçtihatları, LexML Brezilya, Federal Mevzuat, JusDh (İnsan Hakları).</p>
+<h3 id="istatistik-ve-sağlık-verileri-9-servis">İstatistik ve Sağlık Verileri (9 servis)</h3>
+<p>IBGE Genel, IBGE Kütüphanesi, IPEA Portalı, PubMed, JAMA Network, BVS Sağlık, BVS Sağlık Ekonomisi, CDC Wonder / VAERS, MeSH Tanımlayıcıları.</p>
+<h3 id="gelişmiş-arama-ve-dorks-7-servis">Gelişmiş Arama ve Dorks (7 servis)</h3>
+<p>Google Drive Akademik Dork, Google PDF Dork, FilePursuit E-Kitaplar, Google Akademik Sınavlar, Docero (PDF Veri Tabanı), Internet Archive, Project Gutenberg.</p>
+<h3 id="üretkenlik-araçları-6-servis">Üretkenlik Araçları (6 servis)</h3>
+<p>ZeroGPT (Yapay Zeka Dedektörü), Writer Yapay Zeka Dedektörü, Ahrefs Yapay Zeka İnsancıllaştırıcı, OCR Görüntüden Metne, Grafiati (ABNT Kaynakça Oluşturucu), Brezilya ISBN Ajansı.</p>
+<h2 id="7-yapılandırma">7. Yapılandırma</h2>
+<p>Ayarlar paneli yoktur: eklenti yerleşik katalogla çalışır. Genel kısayol <strong>NVDA menüsü → Tercihler → Girdi Hareketleri → Akademik Arama</strong> bölümünden değiştirilebilir. Kategoriler ve servisler NVDA'nızın dilinde gösterilir (katalog 17 dilde çeviri içerir).</p>
+<h2 id="8-gizlilik">8. Gizlilik</h2>
+<p>Eklentinin kendisi <strong>hiçbir ağ isteği yapmaz</strong>. Yazdığınız terimi okur, seçilen servisin URL'sini oluşturur ve bunu varsayılan tarayıcınıza iletir. Bundan sonrası, tıpkı aramayı doğrudan oraya yazmışsınız gibi, tarayıcı ile servis sayfası arasındadır.</p>
+<h2 id="9-sorun-giderme">9. Sorun Giderme</h2>
+<ul>
+<li><strong>&quot;Hata: akademik servisler veri tabanı kullanılamıyor.&quot;</strong> — yerleşik katalog dosyası eksik veya geçersiz; eklentiyi yeniden yükleyin.</li>
+<li><strong>&quot;Geçerli bir arama servisi seçin.&quot;</strong> — listede hiçbir servis seçili değil; ok tuşlarıyla hareket edin ve tekrar deneyin.</li>
+<li><strong>&quot;Aramadan önce bir arama terimi yazın.&quot;</strong> — servis bir terim gerektiriyor; terimi yazın veya &quot;ana sayfayı açar&quot; olarak işaretlenmiş bir servis seçin.</li>
+<li><strong>&quot;Seçilen servisin URL'si geçersiz.&quot;</strong> — katalog girdisi bozuk; eklentiyi yeniden yükleyin.</li>
+<li><strong>&quot;Tarayıcı açılamadı.&quot;</strong> — Windows'ta yapılandırılmış bir varsayılan tarayıcı yok veya tarayıcı açılamadı; bir varsayılan tarayıcı belirleyip tekrar deneyin.</li>
+<li><strong>İletişim kutusu açılmıyor</strong> — eklentinin etkin olduğunu ve kapanmayı bekleyen başka bir iletişim kutusu olmadığını kontrol edin.</li>
+</ul>
+<h2 id="10-sürüm-geçmişi">10. Sürüm Geçmişi</h2>
+<h3 id="100">1.0.0</h3>
+<ul>
+<li>6 kategori ve 55 servis ile ilk sürüm.</li>
+<li>Terim, kategori ve servis seçimi içeren arama iletişim kutusu; aramak için Enter.</li>
+<li>Doğrudan URL araması desteklemeyen servisler işaretlenir ve ana sayfayı açar.</li>
+<li>Arayüz ve kılavuz 17 dile çevrildi.</li>
+</ul>
+<h2 id="11-lisans">11. Lisans</h2>
+<p>GPL v2 — NVDA ile aynı lisans.</p>
+<h2 id="12-katkıda-bulunanlar">12. Katkıda Bulunanlar</h2>
+<ul>
+<li>Yazar: Melhym Quemel — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a></li>
+</ul>
+
+    </main>
+</body>
+</html>

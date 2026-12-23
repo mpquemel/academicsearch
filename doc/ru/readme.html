@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Search Explorer — Руководство пользователя</title>
+    <style>
+:root { --primary: #0056b3; --text: #222; --bg: #fafafa; --code-bg: #f0f0f0; }
+* { box-sizing: border-box; }
+body { font-family: sans-serif; line-height: 1.8; max-width: 860px; margin: 0 auto; padding: 20px; background: var(--bg); color: var(--text); }
+h1 { color: var(--primary); border-bottom: 3px solid var(--primary); padding-bottom: 8px; }
+h2 { color: var(--primary); margin-top: 34px; }
+h3 { color: #333; }
+a { color: var(--primary); }
+a:focus, a:hover { text-decoration: none; outline: 2px solid var(--primary); }
+code, kbd { background: var(--code-bg); padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+kbd { border: 1px solid #ccc; box-shadow: 0 1px 0 #ccc; }
+pre { background: var(--code-bg); padding: 12px; border-radius: 4px; overflow-x: auto; }
+pre code { padding: 0; }
+ul, ol { margin: 10px 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.note { background: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.warning { background: #f8d7da; border-left: 4px solid #dc3545; padding: 12px; margin: 15px 0; border-radius: 4px; }
+.tip { background: #d1e7dd; border-left: 4px solid #198754; padding: 12px; margin: 15px 0; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--primary); color: #fff; }
+tr:nth-child(even) { background: #f4f4f4; }
+.skip-link { position: absolute; top: -40px; left: 0; background: var(--primary); color: #fff; padding: 8px; text-decoration: none; }
+.skip-link:focus { top: 0; }
+nav ul { list-style: none; padding: 0; }
+nav li { margin: 4px 0; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Перейти к основному содержимому</a>
+
+    <header role="banner">
+        <h1>Academic Search Explorer — Руководство пользователя</h1>
+    </header>
+
+    <nav role="navigation" aria-label="Содержание">
+        <h2>Содержание</h2>
+        <ul>
+            <li><a href="#1-описание">1. Описание</a></li>
+            <li><a href="#2-требования">2. Требования</a></li>
+            <li><a href="#3-установка">3. Установка</a></li>
+            <li><a href="#4-команды-и-сочетания-клавиш">4. Команды и сочетания клавиш</a></li>
+            <li><a href="#5-пошаговое-руководство">5. Пошаговое руководство</a></li>
+            <li><a href="#6-категории-и-сервисы-55-сервисов">6. Категории и сервисы (55 сервисов)</a></li>
+            <li><a href="#7-настройка">7. Настройка</a></li>
+            <li><a href="#8-конфиденциальность">8. Конфиденциальность</a></li>
+            <li><a href="#9-устранение-неполадок">9. Устранение неполадок</a></li>
+            <li><a href="#10-история-версий">10. История версий</a></li>
+            <li><a href="#11-лицензия">11. Лицензия</a></li>
+            <li><a href="#12-авторы">12. Авторы</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content" role="main">
+
+<p><strong>Версия 1.0.0</strong> · Автор: <strong>Melhym Quemel</strong> — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a> · <a href="https://github.com/mpquemel/academicsearch">Страница проекта</a></p>
+<h2 id="1-описание">1. Описание</h2>
+<p><strong>Academic Search Explorer</strong> (<code>academicsearch</code>) — это дополнение для NVDA, которое ускоряет академический, юридический и научный поиск, отправляя поисковый запрос напрямую в параметризованные веб-сервисы в вашем браузере по умолчанию.</p>
+<p>Оно предоставляет диалог поиска с <strong>6 категориями</strong> и <strong>55 сервисами</strong> — ИИ-ассистентами, научными базами данных, юридическими источниками, статистическими и медицинскими данными, расширенным поиском (дорками) и инструментами продуктивности — и открывает нужную страницу поиска с уже закодированным запросом, чтобы вам не приходилось вводить его заново.</p>
+<p>С помощью одного сочетания клавиш вы можете:</p>
+<ul>
+<li>Открыть диалог поиска и выбрать категорию (например, <em>Право и законодательство</em>).</li>
+<li>Выбрать сервис (например, <em>Судебная практика STF</em> или <em>Google Scholar</em>) и нажать <strong>Enter</strong> — браузер откроет страницу результатов по вашему запросу.</li>
+<li>Для сервисов, которые не принимают запрос в URL (например, <em>ChatGPT</em> или <em>ZeroGPT</em>), открыть главную страницу сервиса без обязательного заполнения поля запроса.</li>
+</ul>
+<h2 id="2-требования">2. Требования</h2>
+<ul>
+<li><strong>NVDA 2026.1 или выше</strong> (Python 3.13, 64-bit).</li>
+<li><strong>Windows 10 или выше</strong>.</li>
+<li><strong>Веб-браузер по умолчанию</strong>, заданный в Windows (в нём открывается страница сервиса).</li>
+<li><strong>Подключение к Интернету</strong> для загрузки страницы в браузере (само дополнение сетевых запросов не выполняет).</li>
+</ul>
+<h2 id="3-установка">3. Установка</h2>
+<ol>
+<li>Скачайте пакет <code>academicSearch-1.0.0.nvda-addon</code>.</li>
+<li>Откройте файл напрямую либо перейдите в <strong>Меню NVDA → Сервис → Магазин дополнений → Установить из внешнего источника</strong> и выберите скачанный файл.</li>
+<li>Подтвердите установку и перезапустите NVDA по запросу.</li>
+<li>Нажмите <strong>NVDA+Shift+P</strong>, чтобы открыть диалог поиска.</li>
+</ol>
+<p>Чтобы удалить дополнение позже: <strong>Меню NVDA → Сервис → Магазин дополнений → Установленные дополнения → Academic Search Explorer → Удалить</strong>.</p>
+<h2 id="4-команды-и-сочетания-клавиш">4. Команды и сочетания клавиш</h2>
+<table>
+<thead>
+<tr>
+<th>Сочетание клавиш</th>
+<th>Категория</th>
+<th>Действие</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVDA+Shift+P</strong></td>
+<td>Академический поиск</td>
+<td>Открывает диалог <strong>Academic Search Explorer</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>Внутри диалога:</p>
+<table>
+<thead>
+<tr>
+<th>Сочетание клавиш</th>
+<th>Элемент управления</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Alt+T</strong></td>
+<td>Поле поискового запроса</td>
+</tr>
+<tr>
+<td><strong>Alt+C</strong></td>
+<td>Раскрывающийся список категорий</td>
+</tr>
+<tr>
+<td><strong>Alt+S</strong></td>
+<td>Список доступных сервисов</td>
+</tr>
+<tr>
+<td><strong>Alt+P</strong></td>
+<td>Кнопка «Поиск»</td>
+</tr>
+<tr>
+<td><strong>Alt+O</strong></td>
+<td>Кнопка «Закрыть»</td>
+</tr>
+<tr>
+<td><strong>Enter</strong></td>
+<td>В поле запроса запускает поиск; в списке двойной щелчок (Enter) открывает выбранный сервис</td>
+</tr>
+<tr>
+<td><strong>Escape</strong></td>
+<td>Закрывает диалог</td>
+</tr>
+</tbody>
+</table>
+<p>Изменить глобальный жест можно в разделе <strong>Меню NVDA → Параметры → Жесты ввода → Академический поиск</strong>.</p>
+<h2 id="5-пошаговое-руководство">5. Пошаговое руководство</h2>
+<ol>
+<li>Нажмите <strong>NVDA+Shift+P</strong>. Откроется диалог с фокусом в поле поискового запроса.</li>
+<li>Введите запрос, например <code>responsabilidade civil inteligência artificial</code>.</li>
+<li>Нажмите <strong>Alt+C</strong> и выберите категорию, например <em>Право и законодательство</em>.</li>
+<li>Нажмите <strong>Alt+S</strong> и с помощью клавиш со стрелками перейдите к нужному сервису, например <em>Судебная практика STF</em>.</li>
+<li>Нажмите <strong>Enter</strong> (или <strong>Alt+P</strong>). Браузер откроет страницу результатов с уже закодированным запросом.</li>
+</ol>
+<blockquote>
+<p><strong>Совет.</strong> При перемещении по списку сервисов NVDA озвучивает название каждого сервиса. Сервисы, которые не принимают поисковый запрос в URL, помечены как <strong>«открывает главную страницу»</strong>; для них вводить запрос не требуется — открывается главная страница сервиса.</p>
+</blockquote>
+<blockquote>
+<p><strong>Примечание.</strong> После нажатия Enter диалог закрывается, и NVDA объявляет, какой сервис открывается, например <code>Открытие поиска для Судебная практика STF</code>.</p>
+</blockquote>
+<h3 id="51-пример-поиск-правовой-позиции-в-трёх-базах">5.1 Пример: поиск правовой позиции в трёх базах</h3>
+<ol>
+<li><strong>NVDA+Shift+P</strong> → введите <code>dano moral arbitramento</code> → категория <em>Право и законодательство</em> → сервис <em>Судебная практика STF</em> → <strong>Enter</strong>.</li>
+<li>Снова нажмите <strong>NVDA+Shift+P</strong> → запрос остался на месте? Введите его снова → категория <em>Научные базы данных и репозитории</em> → сервис <em>SciELO (Научные статьи)</em> → <strong>Enter</strong>.</li>
+<li>Повторите для <em>Google Scholar</em>.</li>
+</ol>
+<blockquote>
+<p><strong>Совет.</strong> Если запустить поиск с пустым запросом для сервиса, которому требуется запрос, дополнение произнесёт <code>Введите поисковый запрос перед началом поиска.</code> и ничего не откроет.</p>
+</blockquote>
+<h3 id="52-сервисы-без-прямого-поиска">5.2 Сервисы без прямого поиска</h3>
+<p>10 из 55 сервисов не принимают поисковый запрос в URL: они отмечены как <strong>«открывает главную страницу»</strong> и открывают страницу сервиса напрямую (поле запроса не обязательно):</p>
+<ul>
+<li>Google Gemini, Grok AI, Tutor AI, ChatPDF</li>
+<li>CDC Wonder / VAERS</li>
+<li>ZeroGPT (Детектор ИИ), Writer AI Detector, Ahrefs AI Humanizer, OCR Изображение в текст, Grafiati (Оформление ссылок ABNT)</li>
+</ul>
+<h2 id="6-категории-и-сервисы-55-сервисов">6. Категории и сервисы (55 сервисов)</h2>
+<h3 id="академический-ии-10-сервисов">Академический ИИ (10 сервисов)</h3>
+<p>Perplexity AI, Consensus AI, SciSpace (Темы), SciSpace (Перефразирование), ChatGPT, Google Gemini, Grok AI, Globe Engineer, Tutor AI, ChatPDF.</p>
+<h3 id="научные-базы-данных-и-репозитории-18-сервисов">Научные базы данных и репозитории (18 сервисов)</h3>
+<p>Google Scholar, SciELO (Научные статьи), SciELO (Обзорные статьи), SciELO Книги, Портал журналов CAPES, Бразильская цифровая библиотека (BDTD), Журналы USP, Журналы UniCesumar, Open Library, Library of Congress, DOAJ, Elsevier, ArXiv, Semantic Scholar, OpenAlex Academic, CORE Research, OpenAIRE Europe, WorldCat.</p>
+<h3 id="право-и-законодательство-5-сервисов">Право и законодательство (5 сервисов)</h3>
+<p>Jusbrasil / Jus IA, Судебная практика STF, LexML Бразилия, Федеральные нормы, JusDh (Права человека).</p>
+<h3 id="статистические-и-медицинские-данные-9-сервисов">Статистические и медицинские данные (9 сервисов)</h3>
+<p>IBGE Общий поиск, Библиотека IBGE, Портал IPEA, PubMed, JAMA Network, BVS Здоровье, BVS Экономика здравоохранения, CDC Wonder / VAERS, Дескрипторы MeSH.</p>
+<h3 id="расширенный-поиск-и-дорки-7-сервисов">Расширенный поиск и дорки (7 сервисов)</h3>
+<p>Google Drive Академический дорк, Google PDF Дорк, FilePursuit Электронные книги, Google Академические экзамены, Docero (База PDF), Internet Archive, Project Gutenberg.</p>
+<h3 id="инструменты-продуктивности-6-сервисов">Инструменты продуктивности (6 сервисов)</h3>
+<p>ZeroGPT (Детектор ИИ), Writer AI Detector, Ahrefs AI Humanizer, OCR Изображение в текст, Grafiati (Оформление ссылок ABNT), Бразильское агентство ISBN.</p>
+<h2 id="7-настройка">7. Настройка</h2>
+<p>Панель настроек отсутствует: дополнение работает со встроенным каталогом. Глобальное сочетание клавиш можно изменить в разделе <strong>Меню NVDA → Параметры → Жесты ввода → Академический поиск</strong>. Категории и сервисы отображаются на языке вашего NVDA (каталог переведён на 17 языков).</p>
+<h2 id="8-конфиденциальность">8. Конфиденциальность</h2>
+<p>Дополнение <strong>само не выполняет никаких сетевых запросов</strong>. Оно считывает введённый вами запрос, формирует URL выбранного сервиса и передаёт его в ваш браузер по умолчанию. Всё дальнейшее взаимодействие происходит между браузером и страницей сервиса — точно так же, как если бы вы ввели запрос непосредственно там.</p>
+<h2 id="9-устранение-неполадок">9. Устранение неполадок</h2>
+<ul>
+<li><strong>«Ошибка: база данных академических сервисов недоступна.»</strong> — файл встроенного каталога отсутствует или повреждён; переустановите дополнение.</li>
+<li><strong>«Выберите допустимый сервис поиска.»</strong> — в списке не выбран сервис; выберите его клавишами со стрелками и повторите попытку.</li>
+<li><strong>«Введите поисковый запрос перед началом поиска.»</strong> — этому сервису требуется запрос; введите его или выберите сервис с пометкой «открывает главную страницу».</li>
+<li><strong>«Выбранный сервис содержит недопустимый URL.»</strong> — запись в каталоге повреждена; переустановите дополнение.</li>
+<li><strong>«Не удалось открыть браузер.»</strong> — в Windows не задан браузер по умолчанию или произошёл сбой браузера; настройте браузер по умолчанию и повторите попытку.</li>
+<li><strong>Диалог не открывается</strong> — убедитесь, что дополнение включено и никакое другое диалоговое окно не ожидает закрытия.</li>
+</ul>
+<h2 id="10-история-версий">10. История версий</h2>
+<h3 id="100">1.0.0</h3>
+<ul>
+<li>Первый выпуск с 6 категориями и 55 сервисами.</li>
+<li>Диалог поиска с вводом запроса, выбором категории и сервиса; Enter для запуска поиска.</li>
+<li>Сервисы без прямого поиска по URL помечены и открывают главную страницу.</li>
+<li>Интерфейс и руководство переведены на 17 языков.</li>
+</ul>
+<h2 id="11-лицензия">11. Лицензия</h2>
+<p>GPL v2 — та же лицензия, что и у NVDA.</p>
+<h2 id="12-авторы">12. Авторы</h2>
+<ul>
+<li>Автор: Melhym Quemel — <a href="mailto:mpquemel@gmail.com">mpquemel@gmail.com</a></li>
+</ul>
+
+    </main>
+</body>
+</html>
