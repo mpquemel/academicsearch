@@ -1,0 +1,106 @@
+
+msgid ""
+msgstr ""
+"Project-Id-Version: academicSearch 1.0.0\n"
+"Report-Msgid-Bugs-To: mpquemel@gmail.com\n"
+"POT-Creation-Date: 2026-12-23 00:00+0000\n"
+"PO-Revision-Date: 2026-12-23 00:00+0000\n"
+"Last-Translator: Melhym Quemel <mpquemel@gmail.com>\n"
+"Language: zh_TW\n"
+"Language-Team: zh_TW <zh_TW@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: globalPlugins/academicSearch/__init__.py:25
+msgid "Academic AI"
+msgstr "學術 AI"
+
+#: globalPlugins/academicSearch/__init__.py:26
+msgid "Scientific bases and repositories"
+msgstr "科學資料庫與典藏庫"
+
+#: globalPlugins/academicSearch/__init__.py:27
+msgid "Law and legislation"
+msgstr "法律與法規"
+
+#: globalPlugins/academicSearch/__init__.py:28
+msgid "Statistics and health data"
+msgstr "統計與健康資料"
+
+#: globalPlugins/academicSearch/__init__.py:29
+msgid "Advanced search and dorks"
+msgstr "進階搜尋與 dorks"
+
+#: globalPlugins/academicSearch/__init__.py:30
+msgid "Productivity tools"
+msgstr "生產力工具"
+
+#: globalPlugins/academicSearch/__init__.py:86
+msgid "Opens the Academic Search Explorer panel."
+msgstr "開啟 Academic Search Explorer 面板。"
+
+#: globalPlugins/academicSearch/__init__.py:87
+msgid "Academic Search"
+msgstr "學術搜尋"
+
+#: globalPlugins/academicSearch/__init__.py:93
+msgid "Error: academic services database unavailable."
+msgstr "錯誤：無法使用學術服務資料庫。"
+
+#: globalPlugins/academicSearch/__init__.py:126
+msgid "Academic Search Explorer"
+msgstr "Academic Search Explorer"
+
+#: globalPlugins/academicSearch/__init__.py:142
+msgid "Search &term:"
+msgstr "搜尋字詞(&T)："
+
+#: globalPlugins/academicSearch/__init__.py:146
+msgid "&Category:"
+msgstr "類別(&C)："
+
+#: globalPlugins/academicSearch/__init__.py:152
+msgid "&Available services and engines:"
+msgstr "可用的服務與搜尋引擎(&A)："
+
+#: globalPlugins/academicSearch/__init__.py:156
+msgid "&Search"
+msgstr "搜尋(&S)"
+
+#: globalPlugins/academicSearch/__init__.py:158
+msgid "Cl&ose"
+msgstr "關閉(&O)"
+
+#: globalPlugins/academicSearch/__init__.py:212
+msgid "Select a valid search service."
+msgstr "請選取有效的搜尋服務。"
+
+#: globalPlugins/academicSearch/__init__.py:221
+msgid "Type a search term before searching."
+msgstr "請在搜尋前輸入搜尋字詞。"
+
+#: globalPlugins/academicSearch/__init__.py:236
+msgid "The selected service has an invalid URL."
+msgstr "所選服務的網址無效。"
+
+#: globalPlugins/academicSearch/__init__.py:187
+msgid "opens home page"
+msgstr "開啟首頁"
+
+#: globalPlugins/academicSearch/__init__.py:258
+msgid "Could not open the browser."
+msgstr "無法開啟瀏覽器。"
+
+#: globalPlugins/academicSearch/__init__.py:242
+#, python-brace-format
+msgid "Opening search for {service}"
+msgstr "正在開啟 {service} 的搜尋"
+
+#: globalPlugins/academicSearch/__init__.py:244
+#, python-brace-format
+msgid "Opening the home page of {service}"
+msgstr "正在開啟 {service} 的首頁"
+

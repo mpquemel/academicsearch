@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Academic Search Explorer</title>
+<style>
+body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; }
+h1, h2, h3 { color: #2c3e50; }
+code { background: #f8f8f8; padding: 2px 4px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>Academic Search Explorer</h1>
+<h2>Overview</h2>
+<p>Academic Search Explorer is an NVDA add-on that facilitates academic, legal, and scientific research by directing search terms to parameterized web services via the default browser. It provides a search dialog with 6 categories and 55 services.</p>
+
+<h2>Commands</h2>
+<ul>
+<li><strong>NVDA+Shift+P</strong> — Opens the Academic Search Explorer panel.</li>
+</ul>
+
+<h2>Usage</h2>
+<ol>
+<li>Type a search term in the text field (or leave it empty if the service does not use a term).</li>
+<li>Select a category from the dropdown (Alt+C).</li>
+<li>Select a service from the list (Alt+S).</li>
+<li>Press Enter, click Search (Alt+P) or double-click the service to open the results in your default browser.</li>
+<li>To close without searching, press Esc or the Close button (Alt+F).</li>
+</ol>
+<p>Dialog mnemonic shortcuts: Alt+T (term), Alt+C (category), Alt+A (services), Alt+S (search) and Alt+O (close).</p>
+<p>Services without direct URL search appear marked in the list as "opens home page": for those, no term is required and the service home page is opened.</p>
+
+<h2>Categories and Services</h2>
+<h3>Academic AI (10 services)</h3>
+<p>Perplexity AI, Consensus AI, SciSpace (SCISPACE - Topics), SciSpace (Paraphrase), ChatGPT, Google Gemini, Grok AI, Globe Engineer, Tutor AI, ChatPDF.</p>
+<h3>Scientific Databases and Repositories (18 services)</h3>
+<p>Google Scholar, SciELO (Scientific Articles), SciELO (Review Articles), SciELO Books, CAPES Journals Portal, Brazilian Digital Library (BDTD), USP Journals, UniCesumar Journals, Open Library, Library of Congress, DOAJ (Qualified Studies), Elsevier, ArXiv (Exact and Biology), Semantic Scholar, OpenAlex Academic, CORE Research, OpenAIRE Europe, WorldCat.</p>
+<h3>Law and Legislation (5 services)</h3>
+<p>Jusbrasil / Jus IA, STF Jurisprudence, LexML Brazil, Federal Standards, JusDh (Human Rights).</p>
+<h3>Statistics and Health Data (9 services)</h3>
+<p>IBGE General, IBGE Library, IPEA Portal, PubMed, JAMA Network, BVS Health, BVS Health Economics, CDC Wonder / VAERS, MeSH Descriptors.</p>
+<h3>Advanced Search and Dorks (7 services)</h3>
+<p>Google Drive Academic Dork, Google PDF Dork, FilePursuit Ebooks, Google Academic Exams, Docero (PDF Base), Internet Archive, Project Gutenberg.</p>
+<h3>Productivity Tools (6 services)</h3>
+<p>ZeroGPT (AI Detector), Writer AI Detector, Ahrefs AI Humanizer, OCR Image to Text, Grafiati (ABNT Referencer), Brazilian ISBN Agency.</p>
+
+<h2>Known Limitations</h2>
+<ul>
+<li>Some services (e.g., Google Gemini, Grok AI, Tutor AI, ChatPDF, CDC Wonder, ZeroGPT, Writer AI Detector, Ahrefs AI Humanizer, OCR Image to Text, Grafiati) do not support direct URL search. When selected, the service home page opens instead of applying the search term; the term field is not required.</li>
+<li>Prompts and language filters embedded in some services (Perplexity, SciSpace, Google Scholar, CORE) favor Brazilian Portuguese.</li>
+</ul>
+
+<h2>Requirements</h2>
+<ul>
+<li>NVDA 2026.1 or later</li>
+<li>Python 3.13 (included with NVDA)</li>
+</ul>
+
+<h2>Version</h2>
+<p>1.0.0</p>
+
+<h2>Author</h2>
+<p>Melhym Quemel</p>
+
+<h2>License</h2>
+<p>GPL 2.0</p>
+</body>
+</html>

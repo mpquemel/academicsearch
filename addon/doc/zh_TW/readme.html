@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academic Search Explorer — 使用手冊</title>
+<style>
+:root { --bg:#ffffff; --fg:#000000; --link:#0a3570; --focus:#b30000; --card:#f2f2f2; --border:#000000; }
+* { box-sizing:border-box; }
+html { font-size:106%; }
+body { margin:0; background:var(--bg); color:var(--fg); font-family:Segoe UI, Tahoma, Verdana, Arial, sans-serif; line-height:1.7; }
+.skip-link { position:absolute; left:-9999px; top:auto; }
+.skip-link:focus { left:0; top:0; background:#000; color:#fff; padding:0.6rem 1rem; z-index:100; }
+nav { background:var(--card); border-bottom:2px solid var(--border); padding:0.75rem 1rem; }
+nav ul { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:0.75rem; justify-content:center; }
+main { max-width:54rem; margin:0 auto; padding:1.5rem 1rem 3rem; }
+h1 { font-size:2rem; border-bottom:3px solid #000; padding-bottom:0.4rem; }
+h2 { font-size:1.55rem; border-bottom:2px solid #000; padding-bottom:0.25rem; margin-top:2rem; }
+h3 { font-size:1.25rem; margin-top:1.5rem; }
+a { color:var(--link); text-decoration:underline; }
+:focus { outline:3px solid var(--focus); outline-offset:2px; }
+table { border-collapse:collapse; width:100%; margin:1rem 0; }
+th, td { border:1px solid #000; padding:0.5rem 0.7rem; text-align:start; vertical-align:top; }
+th { background:#000; color:#fff; }
+tr:nth-child(even) td { background:var(--card); }
+code, kbd { font-family:Consolas, "Courier New", monospace; background:var(--card); padding:0.1rem 0.3rem; }
+pre { background:var(--card); border:1px solid #000; padding:0.8rem; overflow-x:auto; }
+pre code { background:transparent; padding:0; }
+ul, ol { padding-inline-start:1.5rem; }
+li { margin:0.3rem 0; }
+@media (prefers-reduced-motion: reduce) { * { transition:none !important; animation:none !important; } }
+@media (forced-colors: active) { body { background:Canvas; color:CanvasText; } a { color:LinkText; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav aria-label="Contents"><ul><li><a href="#1-簡介">1. 簡介</a></li><li><a href="#2-系統需求">2. 系統需求</a></li><li><a href="#3-安裝">3. 安裝</a></li><li><a href="#4-指令與鍵盤快捷鍵">4. 指令與鍵盤快捷鍵</a></li><li><a href="#5-逐步使用說明">5. 逐步使用說明</a></li><li><a href="#6-分類與服務55-項服務">6. 分類與服務（55 項服務）</a></li><li><a href="#7-設定">7. 設定</a></li><li><a href="#8-隱私權">8. 隱私權</a></li><li><a href="#9-疑難排解">9. 疑難排解</a></li><li><a href="#10-版本歷程">10. 版本歷程</a></li><li><a href="#11-授權條款">11. 授權條款</a></li><li><a href="#12-致謝">12. 致謝</a></li></ul></nav>
+
+<main id="main">
+<h1 id="academic-search-explorer-使用手冊">Academic Search Explorer — 使用手冊</h1><p><strong>版本 1.0.0</strong> · 作者：<strong>Melhym Quemel</strong> — &lt;mpquemel@gmail.com&gt; · <a href="https://github.com/mpquemel/academicsearch">專案頁面</a></p><h2 id="1-簡介">1. 簡介</h2><p><strong>Academic Search Explorer</strong> (<code>academicsearch</code>) 是一款 NVDA 附加元件，可將搜尋詞直接傳送至預設瀏覽器中的參數化網頁服務，加速學術、法律與科學研究。</p><p>它提供包含 <strong>6 個分類</strong> 與 <strong>55 項服務</strong> 的搜尋對話方塊——涵蓋 AI 助理、科學資料庫、法律資源、統計與健康資料、進階搜尋（dorks）以及生產力工具——並以已編碼的搜尋詞開啟對應的搜尋頁面，讓您無需重複輸入。</p><p>只要一個快捷鍵，您就能：</p><ul><li>開啟搜尋對話方塊並選擇分類（例如 <em>法律與法規</em>）。</li><li>選擇一項服務（例如 <em>STF 判例</em> 或 <em>Google 學術搜尋</em>）並按下 <strong>Enter</strong> — 瀏覽器隨即開啟包含您搜尋詞的結果頁面。</li><li>針對不接受在 URL 中帶入搜尋詞的服務（例如 <em>ChatGPT</em> 或 <em>ZeroGPT</em>），無需填寫搜尋詞欄位即可開啟該服務的首頁。</li></ul><h2 id="2-系統需求">2. 系統需求</h2><ul><li><strong>NVDA 2026.1 或更新版本</strong> (Python 3.13, 64-bit)。</li><li><strong>Windows 10 或更新版本</strong>。</li><li>在 Windows 中設定的 <strong>預設網頁瀏覽器</strong>（服務頁面將在此開啟）。</li><li><strong>網際網路連線</strong>，以便在瀏覽器中載入頁面（此附加元件本身不會發出任何網路要求）。</li></ul><h2 id="3-安裝">3. 安裝</h2><ol><li>下載 <code>academicSearch-1.0.0.nvda-addon</code> 套件。</li><li>直接開啟該檔案，或前往 <strong>NVDA 功能表 → 工具 → 附加元件商店 → 從外部來源安裝</strong>，並選取下載的檔案。</li><li>確認安裝提示，並在系統要求時重新啟動 NVDA。</li><li>按下 <strong>NVDA+Shift+P</strong> 開啟搜尋對話方塊。</li></ol><p>若日後需要移除：<strong>NVDA 功能表 → 工具 → 附加元件商店 → 已安裝的附加元件 → Academic Search Explorer → 移除</strong>。</p><h2 id="4-指令與鍵盤快捷鍵">4. 指令與鍵盤快捷鍵</h2><table><thead><tr><th scope="col">快捷鍵</th><th scope="col">分類</th><th scope="col">動作</th></tr></thead><tbody><tr><td><strong>NVDA+Shift+P</strong></td><td>學術搜尋</td><td>開啟 <strong>Academic Search Explorer</strong> 對話方塊。</td></tr></tbody></table><p>對話方塊內的操作：</p><table><thead><tr><th scope="col">快捷鍵</th><th scope="col">控制項</th></tr></thead><tbody><tr><td><strong>Alt+T</strong></td><td>搜尋詞欄位</td></tr><tr><td><strong>Alt+C</strong></td><td>分類下拉式清單</td></tr><tr><td><strong>Alt+S</strong></td><td>可用服務清單</td></tr><tr><td><strong>Alt+P</strong></td><td>搜尋按鈕</td></tr><tr><td><strong>Alt+O</strong></td><td>關閉按鈕</td></tr><tr><td><strong>Enter</strong></td><td>在搜尋詞欄位中執行搜尋；在清單中連按兩下 (Enter) 開啟所選服務</td></tr><tr><td><strong>Escape</strong></td><td>關閉對話方塊</td></tr></tbody></table><p>您可以在 <strong>NVDA 功能表 → 偏好設定 → 輸入手勢 → 學術搜尋</strong> 中變更全域手勢。</p><h2 id="5-逐步使用說明">5. 逐步使用說明</h2><ol><li>按下 <strong>NVDA+Shift+P</strong>。對話方塊隨即開啟，且焦點位於搜尋詞欄位中。</li><li>輸入搜尋詞，例如 <code>responsabilidade civil inteligência artificial</code>。</li><li>按下 <strong>Alt+C</strong> 並選擇一個分類，例如 <em>法律與法規</em>。</li><li>按下 <strong>Alt+S</strong> 並使用方向鍵移至目標服務，例如 <em>STF 判例</em>。</li><li>按下 <strong>Enter</strong>（或 <strong>Alt+P</strong>）。瀏覽器會開啟已編碼搜尋詞的結果頁面。</li></ol><p>&gt; <strong>提示。</strong> 當您在服務清單中移動時，NVDA 會朗讀每項服務的名稱。不接受在 URL 中帶入搜尋詞的服務會標示為 <strong>「開啟首頁」</strong>；對於這類服務，您不需要輸入搜尋詞，系統會直接開啟該服務的首頁。</p><p>&gt; <strong>備註。</strong> 按下 Enter 後，對話方塊會關閉，且 NVDA 會宣告正在開啟的服務，例如 <code>正在開啟 STF 判例的搜尋</code>。</p><h3 id="51-範例在三個資料庫中搜尋法律論點">5.1 範例：在三個資料庫中搜尋法律論點</h3><ol><li><strong>NVDA+Shift+P</strong> → 輸入 <code>dano moral arbitramento</code> → 分類 <em>法律與法規</em> → 服務 <em>STF 判例</em> → <strong>Enter</strong>。</li><li>再次按下 <strong>NVDA+Shift+P</strong> → 搜尋詞還在嗎？請重新輸入 → 分類 <em>科學資料庫與典藏庫</em> → 服務 <em>SciELO（科學論文）</em> → <strong>Enter</strong>。</li><li>對 <em>Google 學術搜尋</em> 重複相同步驟。</li></ol><p>&gt; <strong>提示。</strong> 若您在需要搜尋詞的服務中，於搜尋詞為空的情況下啟動搜尋，附加元件會宣告 <code>搜尋前請先輸入搜尋詞。</code> 且不會開啟任何頁面。</p><h3 id="52-不支援直接搜尋的服務">5.2 不支援直接搜尋的服務</h3><p>55 項服務中有 10 項不接受在 URL 中帶入搜尋詞：它們在清單中會標示為 <strong>「開啟首頁」</strong>，並直接開啟該服務頁面（搜尋詞欄位非必填）：</p><ul><li>Google Gemini、Grok AI、Tutor AI、ChatPDF</li><li>CDC Wonder / VAERS</li><li>ZeroGPT（AI 偵測器）、Writer AI 偵測器、Ahrefs AI 人性化改寫、OCR 圖片轉文字、Grafiati（ABNT 參考文獻產生器）</li></ul><h2 id="6-分類與服務55-項服務">6. 分類與服務（55 項服務）</h2><h3 id="學術-ai10-項服務">學術 AI（10 項服務）</h3><p>Perplexity AI、Consensus AI、SciSpace（主題）、SciSpace（改寫）、ChatGPT、Google Gemini、Grok AI、Globe Engineer、Tutor AI、ChatPDF。</p><h3 id="科學資料庫與典藏庫18-項服務">科學資料庫與典藏庫（18 項服務）</h3><p>Google 學術搜尋、SciELO（科學論文）、SciELO（綜述論文）、SciELO 圖書、CAPES 期刊入口網站、巴西數位學位論文庫 (BDTD)、USP 期刊、UniCesumar 期刊、Open Library、Library of Congress、DOAJ、Elsevier、ArXiv、Semantic Scholar、OpenAlex Academic、CORE 研究、OpenAIRE Europe、WorldCat。</p><h3 id="法律與法規5-項服務">法律與法規（5 項服務）</h3><p>Jusbrasil / Jus IA、STF 判例、LexML 巴西、聯邦法規標準、JusDh（人權）。</p><h3 id="統計與健康資料9-項服務">統計與健康資料（9 項服務）</h3><p>IBGE 綜合資料、IBGE 圖書館、IPEA 入口網站、PubMed、JAMA Network、BVS 健康資訊網、BVS 健康經濟學、CDC Wonder / VAERS、MeSH 主題詞。</p><h3 id="進階搜尋與-dorks7-項服務">進階搜尋與 Dorks（7 項服務）</h3><p>Google 雲端硬碟學術 Dork、Google PDF Dork、FilePursuit 電子書、Google 學術考試題庫、Docero（PDF 資料庫）、Internet Archive、Project Gutenberg。</p><h3 id="生產力工具6-項服務">生產力工具（6 項服務）</h3><p>ZeroGPT（AI 偵測器）、Writer AI 偵測器、Ahrefs AI 人性化改寫、OCR 圖片轉文字、Grafiati（ABNT 參考文獻產生器）、巴西 ISBN 機構。</p><h2 id="7-設定">7. 設定</h2><p>本附加元件沒有設定面板：它直接使用內建目錄運作。全域快捷鍵可在 <strong>NVDA 功能表 → 偏好設定 → 輸入手勢 → 學術搜尋</strong> 中變更。分類與服務會以您 NVDA 的語言顯示（目錄提供 17 種語言的翻譯）。</p><h2 id="8-隱私權">8. 隱私權</h2><p>本附加元件本身 <strong>不會發出任何網路要求</strong>。它只會讀取您輸入的搜尋詞，組合出所選服務的 URL，並將其交給預設瀏覽器。之後的所有操作皆在瀏覽器與服務頁面之間進行，與您直接在該頁面輸入搜尋詞完全相同。</p><h2 id="9-疑難排解">9. 疑難排解</h2><ul><li><strong>「錯誤：無法使用學術服務資料庫。」</strong> — 內建目錄檔案遺失或無效；請重新安裝附加元件。</li><li><strong>「請選擇有效的搜尋服務。」</strong> — 清單中尚未選取任何服務；請使用方向鍵選取後再試一次。</li><li><strong>「搜尋前請先輸入搜尋詞。」</strong> — 此服務需要搜尋詞；請輸入搜尋詞，或選擇標示為「開啟首頁」的服務。</li><li><strong>「所選服務的 URL 無效。」</strong> — 目錄項目已損毀；請重新安裝附加元件。</li><li><strong>「無法開啟瀏覽器。」</strong> — Windows 未設定預設瀏覽器或瀏覽器啟動失敗；請設定預設瀏覽器後再試一次。</li><li><strong>對話方塊無法開啟</strong> — 請確認附加元件已啟用，且沒有其他對話方塊正等待關閉。</li></ul><h2 id="10-版本歷程">10. 版本歷程</h2><h3 id="100">1.0.0</h3><ul><li>初始版本，包含 6 個分類與 55 項服務。</li><li>提供搜尋對話方塊，支援輸入搜尋詞、選擇分類與服務；按 Enter 執行搜尋。</li><li>不支援直接 URL 搜尋的服務會加以標示並開啟首頁。</li><li>介面與使用手冊翻譯為 17 種語言。</li></ul><h2 id="11-授權條款">11. 授權條款</h2><p>GPL v2 — 與 NVDA 相同的授權條款。</p><h2 id="12-致謝">12. 致謝</h2><ul><li>作者：Melhym Quemel — &lt;mpquemel@gmail.com&gt;</li></ul>
+</main>
+</body>
+</html>

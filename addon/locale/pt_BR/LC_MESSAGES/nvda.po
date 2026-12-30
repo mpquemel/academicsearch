@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Academic AI"
+msgstr "Inteligência Artificial Acadêmica"
+
+msgid "Scientific bases and repositories"
+msgstr "Bases Científicas e Repositórios"
+
+msgid "Law and legislation"
+msgstr "Direito e Legislação"
+
+msgid "Statistics and health data"
+msgstr "Dados Estatísticos e Saúde"
+
+msgid "Advanced search and dorks"
+msgstr "Busca Avançada e Dorks"
+
+msgid "Productivity tools"
+msgstr "Ferramentas de Produtividade"
+
+msgid "Opens the Academic Search Explorer panel."
+msgstr "Abre o painel de exploração do Academic Search Explorer."
+
+msgid "Academic Search"
+msgstr "Pesquisa Acadêmica"
+
+msgid "Error: academic services database unavailable."
+msgstr "Erro: Banco de dados de serviços acadêmicos indisponível."
+
+msgid "Academic Search Explorer"
+msgstr "Academic Search Explorer"
+
+msgid "Search &term:"
+msgstr "&Termo de pesquisa:"
+
+msgid "&Category:"
+msgstr "&Categoria:"
+
+msgid "&Available services and engines:"
+msgstr "&Serviços e motores disponíveis:"
+
+msgid "&Search"
+msgstr "&Pesquisar"
+
+msgid "Cl&ose"
+msgstr "&Fechar"
+
+msgid "Select a valid search service."
+msgstr "Selecione um serviço de busca válido."
+
+msgid "Type a search term before searching."
+msgstr "Digite um termo de pesquisa antes de buscar."
+
+msgid "The selected service has an invalid URL."
+msgstr "O serviço selecionado tem uma URL inválida."
+
+msgid "opens home page"
+msgstr "abre a página inicial"
+
+msgid "Could not open the browser."
+msgstr "Não foi possível abrir o navegador."
+
+msgid "Opening search for {service}"
+msgstr "Direcionando pesquisa para {service}"
+
+msgid "Opening the home page of {service}"
+msgstr "Abrindo a página inicial de {service}"
+

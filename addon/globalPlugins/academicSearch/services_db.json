@@ -1,0 +1,317 @@
+{
+  "categories": [
+    {
+      "id": "ia_academic",
+      "name": "Inteligência Artificial Acadêmica",
+      "services": [
+        {
+          "id": "perplexity",
+          "name": "Perplexity AI",
+          "url_template": "https://www.perplexity.ai/?q=responda+em+portugues+do+brasil,+{query}"
+        },
+        {
+          "id": "consensus",
+          "name": "Consensus AI",
+          "url_template": "https://consensus.app/search/?q={query}"
+        },
+        {
+          "id": "scispace",
+          "name": "SciSpace (SCISPACE - Temas)",
+          "url_template": "https://typeset.io/search?q=responda+em+portugues+do+brasil,+{query}"
+        },
+        {
+          "id": "scispace_para",
+          "name": "SciSpace (Paráfrase)",
+          "url_template": "https://typeset.io/paraphraser?q=responda+em+portugues+do+brasil,+{query}"
+        },
+        {
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "url_template": "https://chatgpt.com/?model=auto&q={query}"
+        },
+        {
+          "id": "gemini",
+          "name": "Google Gemini",
+          "url_template": "https://gemini.google.com/app"
+        },
+        {
+          "id": "grok",
+          "name": "Grok AI",
+          "url_template": "https://x.com/i/grok?focus=1"
+        },
+        {
+          "id": "globe_engineer",
+          "name": "Globe Engineer",
+          "url_template": "https://explorer.globe.engineer/?q=%5B%22{query}%20portugu%C3%AAs(PT-BR)%22%5D",
+          "encoding": "json"
+        },
+        {
+          "id": "tutor_ai",
+          "name": "Tutor AI",
+          "url_template": "https://tutorai.me"
+        },
+        {
+          "id": "chatpdf",
+          "name": "ChatPDF",
+          "url_template": "https://www.chatpdf.com/"
+        }
+      ]
+    },
+    {
+      "id": "bases_cientificas",
+      "name": "Bases Científicas e Repositórios",
+      "services": [
+        {
+          "id": "google_scholar",
+          "name": "Google Acadêmico",
+          "url_template": "https://scholar.google.com.br/scholar?q={query}&hl=pt-BR&lr=lang_pt"
+        },
+        {
+          "id": "scielo_artigos",
+          "name": "SciELO (Artigos Científicos)",
+          "url_template": "https://search.scielo.org/?lang=pt&count=15&from=1&output=site&q={query}&filter%5Btype%5D%5B%5D=research-article"
+        },
+        {
+          "id": "scielo_revisao",
+          "name": "SciELO (Artigos de Revisão)",
+          "url_template": "https://search.scielo.org/?lang=pt&count=15&from=1&output=site&q={query}&filter%5Btype%5D%5B%5D=review-article"
+        },
+        {
+          "id": "scielo_livros",
+          "name": "SciELO Livros",
+          "url_template": "https://search.livros.scielo.org/search/?output=site&lang=pt&q={query}&where=BOOK"
+        },
+        {
+          "id": "capes",
+          "name": "Portal de Periódicos CAPES",
+          "url_template": "https://www.periodicos.capes.gov.br/index.php/acervo/buscador.html?q=all%3Acontains%28{query}%29&source=all&language%5B%5D=language%3D%3DPortugu%C3%AAs&mode=advanced"
+        },
+        {
+          "id": "bdtd",
+          "name": "Biblioteca Digital Brasileira (BDTD)",
+          "url_template": "https://bdtd.ibict.br/vufind/Search/Results?type=AllFields&lookfor={query}"
+        },
+        {
+          "id": "usp",
+          "name": "Revistas USP",
+          "url_template": "https://www.revistas.usp.br/index/search/search?query={query}"
+        },
+        {
+          "id": "unicesumar",
+          "name": "UniCesumar Periódicos",
+          "url_template": "https://www.unicesumar.edu.br/site-search/?phrase={query}"
+        },
+        {
+          "id": "open_library",
+          "name": "Open Library",
+          "url_template": "https://openlibrary.org/search?q={query}&mode=everything"
+        },
+        {
+          "id": "loc",
+          "name": "Library of Congress (Congresso)",
+          "url_template": "https://www.loc.gov/search/?fa=language:portuguese&q={query}"
+        },
+        {
+          "id": "doaj",
+          "name": "DOAJ (Estudos Qualificados)",
+          "url_template": "https://www.doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22{query}%22%7D%7D%7D",
+          "encoding": "json"
+        },
+        {
+          "id": "elsevier",
+          "name": "Elsevier",
+          "url_template": "https://www.elsevier.com/search-results?query={query}"
+        },
+        {
+          "id": "arxiv",
+          "name": "ArXiv (Exatas e Biologia)",
+          "url_template": "https://arxiv.org/search/?query={query}&searchtype=all"
+        },
+        {
+          "id": "semanticscholar",
+          "name": "Semantic Scholar",
+          "url_template": "https://www.semanticscholar.org/search?q={query}&sort=relevance"
+        },
+        {
+          "id": "openalex",
+          "name": "OpenAlex Academic",
+          "url_template": "https://openalex.org/works?q={query}"
+        },
+        {
+          "id": "core",
+          "name": "CORE Pesquisas",
+          "url_template": "https://core.ac.uk/search?q={query}+AND+language%3A%22pt%22"
+        },
+        {
+          "id": "openaire",
+          "name": "OpenAIRE Europe",
+          "url_template": "https://explore.openaire.eu/search/find/research-outcomes?fv0={query}&f0=q&resultbestaccessright=%22Open%20Access%22"
+        },
+        {
+          "id": "worldcat",
+          "name": "WorldCat",
+          "url_template": "https://search.worldcat.org/pt/search?q={query}"
+        }
+      ]
+    },
+    {
+      "id": "juridico",
+      "name": "Direito e Legislação",
+      "services": [
+        {
+          "id": "jusbrasil",
+          "name": "Jusbrasil / Jus IA",
+          "url_template": "https://www.jusbrasil.com.br/busca?q={query}"
+        },
+        {
+          "id": "stf",
+          "name": "STF Jurisprudência",
+          "url_template": "https://jurisprudencia.stf.jus.br/pages/search?queryString={query}"
+        },
+        {
+          "id": "lexml",
+          "name": "LexML Brasil",
+          "url_template": "https://www.lexml.gov.br/busca/search?keyword={query}"
+        },
+        {
+          "id": "normas_federais",
+          "name": "Normas Federais",
+          "url_template": "https://normas.leg.br/busca?q={query}"
+        },
+        {
+          "id": "jusdh",
+          "name": "JusDh (Direitos Humanos)",
+          "url_template": "https://www.jusdh.org.br/?s={query}"
+        }
+      ]
+    },
+    {
+      "id": "estatisticas_saude",
+      "name": "Dados Estatísticos e Saúde",
+      "services": [
+        {
+          "id": "ibge_portal",
+          "name": "IBGE Geral",
+          "url_template": "https://www.ibge.gov.br/busca.html?searchword={query}"
+        },
+        {
+          "id": "ibge_bib",
+          "name": "IBGE Biblioteca",
+          "url_template": "https://biblioteca.ibge.gov.br/index.php/biblioteca-catalogo?acervo=coleta&campo=titulo&texto={query}&digital=false"
+        },
+        {
+          "id": "ipea",
+          "name": "IPEA Portal",
+          "url_template": "https://www.ipea.gov.br/portal/busca-geral?q={query}"
+        },
+        {
+          "id": "pubmed",
+          "name": "PubMed",
+          "url_template": "https://pubmed.ncbi.nlm.nih.gov/?term={query}"
+        },
+        {
+          "id": "jamanetwork",
+          "name": "JAMA Network",
+          "url_template": "https://jamanetwork.com/searchresults?q={query}&allSites=1"
+        },
+        {
+          "id": "bvs_saude",
+          "name": "BVS Saúde",
+          "url_template": "https://pesquisa.bvsalud.org/portal/?lang=pt&q={query}"
+        },
+        {
+          "id": "bvs_economia",
+          "name": "BVS Economia da Saúde",
+          "url_template": "https://pesquisa.bvsalud.org/economia/?lang=pt&q={query}&engine=ECOS"
+        },
+        {
+          "id": "cdc_wonder",
+          "name": "CDC Wonder / VAERS",
+          "url_template": "https://wonder.cdc.gov/vaers.html"
+        },
+        {
+          "id": "mesh",
+          "name": "Descritores MeSH",
+          "url_template": "https://meshb.nlm.nih.gov/search?searchMethod=SubString&searchInField=termDescriptor&q={query}"
+        }
+      ]
+    },
+    {
+      "id": "deep_web_busca",
+      "name": "Busca Avançada e Dorks",
+      "services": [
+        {
+          "id": "google_drive_dork",
+          "name": "Google Drive Acadêmico (Dork)",
+          "url_template": "https://www.google.com/search?q=site:drive.google.com+{query}"
+        },
+        {
+          "id": "google_pdf_dork",
+          "name": "Google PDF Dork",
+          "url_template": "https://www.google.com/search?q=filetype:pdf+{query}"
+        },
+        {
+          "id": "filepursuit_ebook",
+          "name": "FilePursuit Ebooks",
+          "url_template": "https://filepursuit.com/pursuit?q={query}&type=ebook"
+        },
+        {
+          "id": "google_provas",
+          "name": "Google Provas Acadêmicas",
+          "url_template": "https://www.google.com.br/search?q=site:edu+({query})+provas"
+        },
+        {
+          "id": "docero",
+          "name": "Docero (Base PDF)",
+          "url_template": "https://doceru.com/show/?q={query}"
+        },
+        {
+          "id": "internet_archive",
+          "name": "Internet Archive",
+          "url_template": "https://archive.org/search?query={query}"
+        },
+        {
+          "id": "gutenberg",
+          "name": "Projeto Gutenberg",
+          "url_template": "https://www.gutenberg.org/ebooks/search/?query={query}"
+        }
+      ]
+    },
+    {
+      "id": "produtividade",
+      "name": "Ferramentas de Produtividade",
+      "services": [
+        {
+          "id": "zerogpt",
+          "name": "ZeroGPT (Detector IA)",
+          "url_template": "https://www.zerogpt.com/pt"
+        },
+        {
+          "id": "writer_detector",
+          "name": "Writer Detector IA",
+          "url_template": "https://writer.com/ai-content-detector/"
+        },
+        {
+          "id": "ai_humanizer",
+          "name": "Ahrefs Humanizar Texto",
+          "url_template": "https://ahrefs.com/pt/writing-tools/ai-humanizer"
+        },
+        {
+          "id": "prepostseo",
+          "name": "OCR Imagem para Texto",
+          "url_template": "https://www.prepostseo.com/br/image-to-text"
+        },
+        {
+          "id": "grafiati",
+          "name": "Grafiati (Referenciador ABNT)",
+          "url_template": "https://www.grafiati.com/pt/"
+        },
+        {
+          "id": "isbn_br",
+          "name": "Agência Brasileira do ISBN",
+          "url_template": "https://www.cblservicos.org.br/isbn/pesquisa/?page=1&q={query}&filtrar_por%5B0%5D=isbn"
+        }
+      ]
+    }
+  ]
+}
